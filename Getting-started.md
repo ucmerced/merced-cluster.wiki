@@ -1,61 +1,60 @@
 **A Brief Users Guide to the MERCED High Performance Cluster**
 
-**Contents**  
-**1 Introductory Comments **  
-**2 Mandatory Acknowledgement **  
-**3 Getting a MERCED Account **  
-**4 Accessing MERCED **  
-**5 Modules **  
-**6 Software and Libraries **  
-**7 Running Jobs & Queue Details **  
-**8 About MERCED **
-
-
 # Introductory comments
 
 The purpose of this document is to provide a brief introduction to the
 Multi-Environment Research Computer for Exploration and Discovery (MERCED)
-high-performance computing cluster. The MERCED cluster runs with the CentOS
-operating system, a standard flavor of Linux, and employs the Slurm job
-scheduler and queueing system to manage job runs. General use details for
-CentOS, Linux, and Slurm are widely available on the world-wide-web. With this
-in mind, the goal of this brief guide is to provide new MERCED users with a
-simple set of steps to get started and to describe system-specific details
-necessary for running calculations.  
+high-performance computing cluster. The MERCED cluster runs with the
+[CentOS](https://www.centos.org/) 7 operating system, a standard flavor of
+Linux, and employs the [Slurm](https://slurm.schedmd.com/) job scheduler and
+queueing system to manage job runs. General use details for CentOS, Linux, and
+Slurm are widely available on the world-wide-web. With this in mind, the goal
+of this brief guide is to provide new MERCED users with a simple set of steps
+to get started and to describe system-specific details necessary for running
+calculations.  
 
 # Mandatory acknowledgement
 
 All MERCED users must agree to acknowledge the MERCED Cluster and the
 supporting NSF grant (ACI-1429783) in talks, posters, manuscripts, and other
 forms of dissemination relying on results obtained from time on MERCED. An
-example acknowledgement section is: The authors gratefully acknowledge
-computing time on the Multi-Environment Computer for Exploration and Discovery
-(MERCED) cluster at UC Merced, which was funded by National Science Foundation
-Grant No. ACI-1429783.  From time to time the Committee on Research Computing
-(CoRC) may request a report of publications and presentations authored by
-MERCED users that have included results of calculations on MERCED. This
-information may be used by CoRC in advertising and report documents, future
-proposals, and/or other materials related to research computing at UC Merced.
-Failure to respond to CoRC report requests and/or failure to acknowledge MERCED
-usage in research dissemination  may result in suspension or termination of one
-or more user accounts associated with the non-compliant PI’s group.  
+example acknowledgement section is: 
+
+```
+The authors gratefully acknowledge computing time on the Multi-Environment
+Computer for Exploration and Discovery (MERCED) cluster at UC Merced, which was
+funded by National Science Foundation Grant No. ACI-1429783.
+```
+
+From time to time the Committee on Research Computing (CoRC) may request a
+report of publications and presentations authored by MERCED users that have
+included results of calculations on MERCED. This information may be used by
+CoRC in advertising and report documents, future proposals, and/or other
+materials related to research computing at UC Merced. Failure to respond to
+CoRC report requests and/or failure to acknowledge MERCED usage in research
+dissemination  may result in suspension or termination of one or more user
+accounts associated with the non-compliant PI’s group.  
 
 # Getting a MERCED account
 
 The daily maintenance of the MERCED cluster is presently shared by HPC
 Administrator Sarvani Chadalapaka, Director of Cyberinfrastructure and Research
-Computing Jefferey Weekley, and chemistry professor Hrant Hratchian. User
-account requests should be requested as shown
+Computing Jefferey Weekley, chemistry professor Hrant Hratchian and Research
+Facilitator Matthias Bussonnier. User account requests should be requested as
+shown
 [here](http://hpcwiki.ucmerced.edu/knowledgebase/getting-a-merced-account/) and
 questions/concerns regarding MERCED should be addressed via e-mail at
-helpdesk@ucmerced.edu.  The standard convention is for new users to be assigned
-a MERCED usernames matching their UCM IDs. Furthermore, all user accounts must
-be associated with a UCM faculty member or other Principal Investigator (PI).
-Each PI account has at least one user group and one queue project associate
-with is, which may be used by all group members. PI’s must notify the system
-administration staff when students, postdoctorals, and other group members
-depart the University and should no longer have access to MERCED. All data
-stored in a user accounts will be accessible at all times by the associated PI.  
+`helpdesk@ucmerced.edu`. Accounts and usage of the Merced Cluster is provided
+free of charge. 
+
+The standard convention is for new users to be assigned a MERCED usernames
+matching their UCM IDs. Furthermore, all user accounts must be associated with
+a UCM faculty member or other Principal Investigator (PI). Each PI account has
+at least one user group and one queue project associate with is, which may be
+used by all group members. PI’s must notify the system administration staff
+when students, postdoctorals, and other group members depart the University and
+should no longer have access to MERCED. All data stored in a user accounts will
+be accessible at all times by the associated PI.  
 
 # Accessing MERCED
 
@@ -81,12 +80,18 @@ helpdesk@ucmerced.edu.
 
 # Modules
 
-Many software and library packages require specific user environment settings for successful execution or use. The Modules Environment package provides a straightforward mechanism for users to dynamically load and manage such environment settings on MERCED. For example, to load the environmental variables and other settings necessary for using the Intel compiler one executes the command  
-module load intel  
-A complete guide to the use of Modules can be found by using the command  
-man module  
-at the command line on MERCED. Here, we outline the five basic uses of Modules we expect users will find most useful.  
-Most commonly, users will make use of options avail, load, list, unload, and swap. A table describing each of these Modules options is given below. Examples using Modules are given in a number of submission scripts shown below in the section on Running Jobs & Queue Details.
+Many software and library packages require specific user environment settings
+for successful execution or use. The Modules Environment package provides a
+straightforward mechanism for users to dynamically load and manage such
+environment settings on MERCED. For example, to load the environmental
+variables and other settings necessary for using the Intel compiler one
+executes the command  module load intel  A complete guide to the use of Modules
+can be found by using the command  man module  at the command line on MERCED.
+Here, we outline the five basic uses of Modules we expect users will find most
+useful.  Most commonly, users will make use of options avail, load, list,
+unload, and swap. A table describing each of these Modules options is given
+below. Examples using Modules are given in a number of submission scripts shown
+below in the section on Running Jobs & Queue Details.
 
 <table>
 
