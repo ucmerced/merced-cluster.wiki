@@ -138,7 +138,7 @@ loaded into the user environment.
 
 <td >This       command        unloads       the environment
 
-corresponding to &lt;mod_name&lt;.
+corresponding to &lt;mod_name&gt;.
 
 </td>
 
@@ -146,7 +146,7 @@ corresponding to &lt;mod_name&lt;.
 
 <tr>
 
-<td >module swap &lt;mod_1&gt; &lt;mod_2&gt;<td>
+<td >module swap &lt;mod_1&gt; &lt;mod_2&gt;</td>
 
 <td >This       command        unloads       the environment
 
