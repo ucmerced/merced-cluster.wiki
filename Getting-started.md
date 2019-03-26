@@ -351,12 +351,14 @@ _Typical use of the queue system begins by writing a submission script that will
 # cores (--ntasks option) on a single node(--nodes option). This job will also run a global #script called
 # run. For more info on this script, cat /usr/local/bin/merced_node_print.
 #  
+
 whoami
 
 pwd
 
 uptime
-merced_node_print -d
+hostname
+datetime
 ```
 
 # About Merced
