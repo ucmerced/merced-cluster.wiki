@@ -110,11 +110,11 @@ Most commonly, users will make use of options avail, load, list, unload, and swa
 
 <tr>
 
-<td >module load \<mod_name\></td>
+<td >module load &lt;mod_name&gt; </td>
 
 <td >This command loads the environment corresponding
 
-to \<mod_name\>.
+to &lt;mod_name&gt;.
 
 </td>
 
@@ -134,11 +134,11 @@ loaded into the user environment.
 
 <tr>
 
-<td >module unload \<mod_name\></td>
+<td >module unload &lt;mod_name&gt;</td>
 
 <td >This       command        unloads       the environment
 
-corresponding to <mod_name>.
+corresponding to &lt;mod_name&lt;.
 
 </td>
 
@@ -146,11 +146,11 @@ corresponding to <mod_name>.
 
 <tr>
 
-<td >module swap <mod_1> <mod_2></td>
+<td >module swap &lt;mod_1&gt; &lt;mod_2&gt;<td>
 
 <td >This       command        unloads       the environment
 
-corresponding       to     <mod_1>      and      loads that corresponding to <mod_2>.
+corresponding       to     &lt;mod_1&gt;      and      loads that corresponding to &lt;mod_2&gt;.
 
 </td>
 
