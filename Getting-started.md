@@ -162,13 +162,22 @@ corresponding       to     &lt;mod_1&gt;      and      loads
 
 # Software and libraries
 
-MERCED offers a number of software packages and libraries for all users. A complete catalogue of software and libraries available on MERCED is being developed and will be made available in the near future. The command  
-**module avail**  
-can be used to see a full list of available Modules Environments packages, which provides a near complete list of shared packages. Additionally, users may build code locally in one’s account so long as such codes and usage are consistent with applicable Federal law, State law, and University policies.  
-Note that code and data placed on MERCED by a user can be shared with all members of the relevant PI user group by setting desired read, write, and or executable permissions. For example, if a user in UC Merced Prof. Suzanne Sindi’s group has built an executable program named our_program that others in the group wish to use, the command  
-**ls -l**  
-can be used to check on user group assignment and permissions. If the program is not assigned to the ucm_ssindi user group and/or the user group does not have executable permission, the owner can use the following commands from within the directory housing our_program  
-**chgrp ucm_ssindi our_program chmod g+x our_program**  
+MERCED offers a number of software packages and libraries for all users. A
+complete catalogue of software and libraries available on MERCED is being
+developed and will be made available in the near future. The command  `module
+avail` can be used to see a full list of available Modules Environments
+packages, which provides a near complete list of shared packages. Additionally,
+users may build code locally in one’s account so long as such codes and usage
+are consistent with applicable Federal law, State law, and University policies.
+Note that code and data placed on MERCED by a user can be shared with all
+members of the relevant PI user group by setting desired read, write, and or
+executable permissions. For example, if a user in UC Merced Prof. Suzanne
+Sindi’s group has built an executable program named our_program that others in
+the group wish to use, the command  `ls -l`  can be used to check on user
+group assignment and permissions. If the program is not assigned to the
+ucm_ssindi user group and/or the user group does not have executable
+permission, the owner can use the following commands from within the directory
+housing our_program  `chgrp ucm_ssindi our_program chmod g+x our_program`  
 
 # Running jobs & queue details
 
