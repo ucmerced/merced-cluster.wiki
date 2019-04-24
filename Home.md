@@ -10,11 +10,14 @@ with the research IT team.
 
 The Merced Cluster will Physically Move Over to the Research Container (aka MORC) during the month of May. This will lead to a Lower Obtainable Resource for Computing (LORC). That is to say the Merced Cluster will have less core, and slower disk than usual for about 3 weeks (duration of the move). The timeline is approximatively the following; 
 
-   - May 7th: wind down of the `long.q`
-   - May 17th: wind down of the `full.q`
+   - May 7th: start wind down of the `long.q`, and `gpu.q`
+   - May 16th: Partial `fast.q` and `std.q` : wind-down (mrcd1-32). 
+   - May 17th: start wind down of the `full.q`
+   - May 17th: Shutdown mrcd1-32 and `gpu.q`, move the nodes ahead of time to the new Facility.
    - May 20th: wind down of the `std.q` and `fast.q`
-   - May 21st: Merced cluster Down for the day (hopefully less than a few hours). 
-   - May 22cd-June7th : long.q will have a high priority to catch up with jobs pending over the past few weeks.
+   - May 21st: Merced cluster Down for the day (hopefully less than a few hours). Move networking and storage. 
+   - May 22nd : fast, std and long partially back online. 
+   - May 23rd-June7th : long.q will have a high priority to catch up with jobs pending over the past few weeks.
 
 Tips on Research Computing (TORC): 
    - During the wind-down period, **set a time limit for your job**, is slurm know that your jojb takes less than X time and *will finish before May 21st* you job will not be held pending. e.g: `#SBATCH --time=2-05:12:00` (2 days 5 hours, 12 minutes, can be submitted until late on may 20th and might still find time to run).
