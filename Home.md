@@ -8,7 +8,7 @@ with the research IT team.
 
 ## MoRC – May 2019. 
 
-The Merced Cluster will Physically Move Over to the Research Container (aka MORC) during the month of May. This will lead to a Lower Obtainable Resource for Computing (LORC). That is to say the Merced Cluster will have less core, and slower disk than usual for about 3 weeks (duration of the move). The timeline is approximatively the following; 
+The MERCED Cluster will Physically Move Over to the [Research Container](https://merced2020.ucmerced.edu/researchserver) (aka MORC) during the month of May. This will lead to a Lower Obtainable Resource for Computing (LORC)during the duration of the move. That is to say the MERCED Cluster will have less cores, and slower disk than usual for about 3 weeks (during the duration of the move). The timeline is approximately the following: 
 
    - May 7th: start wind down of the `long.q`, and `gpu.q`
    - May 16th: Partial `fast.q` and `std.q` : wind-down (mrcd1-32). 
