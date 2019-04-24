@@ -20,7 +20,7 @@ The MERCED Cluster will Physically Move Over to the [Research Container](https:/
    - May 23rd-June7th : long.q will have a high priority to catch up with jobs pending over the past few weeks.
 
 Tips on Research Computing (TORC): 
-   - During the wind-down period, **set a time limit for your job**, is slurm know that your jojb takes less than X time and *will finish before May 21st* you job will not be held pending. e.g: `#SBATCH --time=2-05:12:00` (2 days 5 hours, 12 minutes, can be submitted until late on may 20th and might still find time to run).
+   - During the wind-down period, **set a time limit for your job**, if slurm knows that your job takes less than X amount of time and *will finish before May 21st* you job will not be held pending. e.g: `#SBATCH --time=2-05:12:00` (2 days 5 hours, 12 minutes, can be submitted until late on may 20th and might still find time to run).
 
 # Helping with the move: 
 
