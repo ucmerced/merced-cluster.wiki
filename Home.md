@@ -8,18 +8,20 @@ with the Research IT team.
 
 ## Move over to Research Container – May 2019. 
 
+ - [May 9th], Scheduled maintnance has been pushed by a week.
+
 Job on Hold  with **NodesNotAvailable** ? Set a time limit for your job (read below)!
 
 The MERCED Cluster will Physically Move Over to the [Research Container](https://merced2020.ucmerced.edu/researchserver) (aka MORC) during the month of May. This will lead to a Lower Obtainable Resource for Computing (LORC)during the duration of the move. That is to say the MERCED Cluster will have less cores, and slower disk than usual for about 3 weeks (during the duration of the move). The timeline is approximately the following: 
 
-   - May 7th: start wind down of the `long.q`, and `gpu.q`
-   - May 16th: Partial `fast.q` and `std.q` : wind-down (mrcd1-32). 
-   - May 17th: start wind down of the `full.q`
-   - May 17th: Shutdown mrcd1-32 and `gpu.q`, move the nodes ahead of time to the new Facility.
-   - May 20th: wind down of the `std.q` and `fast.q`
-   - May 21st: Merced cluster Down for the day (hopefully less than a few hours). Move networking and storage. 
-   - May 22nd : fast, std and long partially back online. 
-   - May 23rd-June7th : long.q will have a high priority to catch up with jobs pending over the past few weeks.
+   - May 14th: start wind down of the `long.q`, and `gpu.q`
+   - May 23th: Partial `fast.q` and `std.q` : wind-down (mrcd1-32). 
+   - May 24th: start wind down of the `full.q`
+   - May 24th: Shutdown mrcd1-32 and `gpu.q`, move the nodes ahead of time to the new Facility.
+   - May 27th: wind down of the `std.q` and `fast.q`
+   - May 28st: Merced cluster Down for the day (hopefully less than a few hours). Move networking and storage. 
+   - May 29nd : fast, std and long partially back online. 
+   - May 30rd-June14th : long.q will have a high priority to catch up with jobs pending over the past few weeks.
 
 Tips on Research Computing (TORC): 
    - During the wind-down period, **set a time limit for your job**, 
