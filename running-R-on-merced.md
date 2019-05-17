@@ -48,8 +48,6 @@ and how long the job will run.
 **Line 3,4,5:** Indicates that we want 1 machine, are going to run only a single
 task on that machine, and
 
-
-
 **Line 7:** This loads the anaconda module which is required to activate your R
 virtual environment.
 
@@ -62,5 +60,11 @@ over `R CMD BATCH`.
 Assuming that you name the above script my.R.job.sub you would submit it to the
 queue by running `sbatch my.R.job.sub`. You can check the status of your job
 using `squeue -u <yourusername>`.
+
+# Running R across multiple nodes.
+
+When running R over multiple nodes we recommend using `doMPI` instead of
+`doParallel`, and starting your R process with `mpirun -np <number of cored>
+Rscript myrscript.R`
 
 
