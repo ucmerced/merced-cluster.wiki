@@ -40,6 +40,7 @@ We'd love to have your muscle and brain to help with the move. It's a good exper
 
 
 
-## First time using the Merced cluster ? 
+## First time using the MERCED cluster ? 
 
-First you need to [request an account](https://it.ucmerced.edu/content/merced-cluster-new-user-account), then we recommend for you to continue with [[Getting started]] then [[Introduction to slurm]]
+First you need to [request an account](https://it.ucmerced.edu/content/merced-cluster-new-user-account), then we recommend for you to continue with [[Getting Started]] then [[Introduction to slurm]]. 
+For further assistance, please see [Getting Help Section](https://github.com/ucmerced/merced-cluster/wiki/Getting-Help-With-Research-Computing)
