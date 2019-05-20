@@ -14,6 +14,8 @@ Job on Hold  with **ReqNodeNotAvail** and **UnavailableNodes** ? Set a time limi
 
 The MERCED Cluster will Physically Move Over to the [Research Container](https://merced2020.ucmerced.edu/researchserver) (aka MORC) during the month of May. This will lead to a Lower Obtainable Resource for Computing (LORC)during the duration of the move. That is to say the MERCED Cluster will have less cores, and slower disk than usual for about 3 weeks (during the duration of the move). The timeline is approximately the following: 
 
+(Delivery of necessary equipement for the move have been delayed, timeline will likely be delayed)
+
    - May 14th: start wind down of the `long.q`, and `gpu.q`
    - May 23th: Partial `fast.q` and `std.q` : wind-down (mrcd1-32). 
    - May 24th: start wind down of the `full.q`
@@ -26,7 +28,7 @@ The MERCED Cluster will Physically Move Over to the [Research Container](https:/
 Tips on Research Computing (TORC): 
    - During the wind-down period, **set a time limit for your job**, 
 
-If Slurm knows that your job takes less than X amount of time and *will finish before May 21st* you job will not be held pending. e.g: `#SBATCH --time=2-05:12:00` (2 days 5 hours, 12 minutes, can be submitted until late on may 20th and might still find time to run).
+If Slurm knows that your job takes less than X amount of time and *will finish before the HEAD node moves* your job will not be held pending. e.g: `#SBATCH --time=2-05:12:00` (2 days 5 hours, 12 minutes, can be submitted until late on may 20th and might still find time to run).
 
 If Slurm **cannot prove** your job will finish before the nodes get moved – **your job will be put on hold**. Thus: Set at timelimit for your job.
 
