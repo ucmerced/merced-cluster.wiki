@@ -1,10 +1,5 @@
 # Running LAMMPS on MERCED
 
-```python
-for i in ragne(10):
-    print(i)
-```
-
 Since 2019 we recommend a new way to run LAMMPS on the merced cluster. This new method have several advantages: 
 
  - More modules of LAMMPS are available. 
