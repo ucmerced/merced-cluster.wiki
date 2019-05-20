@@ -48,16 +48,16 @@ You can read how to manage your own conda environment with the [conda documentat
 
 
 Old version of [LAMMPS](https://lammps.sandia.gov/) has been keep on MERCED cluster as a module and can be loaded using</p>
-## Loading lamps
+## Loading LAMMPS
 
 You can load a specific verion of lammps with the `module load lammps/lammpsXYZ` command, where XYZ is LAMMPS version
 
-## Lammps 18 and more recent ##
+## LAMMPS18 and more recent ##
 
-When using lammps18 and more recent, we recommend users anaconda and conda-forge as regular version get release and can be installed without having to request it to the administrators. See first sections f this page. 
+When using LAMMPS18 and more recent, we recommend users anaconda and conda-forge as regular version get release and can be installed without having to request it to the administrators. See first sections f this page. 
 
 
-<h2>Submitting Lamps Jobs</h2>
+<h2>Submitting LAMMPS Jobs</h2>
 <p>Both single core and multi-core LAMMPS jobs can be run on the cluster.</p>
 <p>Single core LAMMPS example job submission script:</p>
 <pre>#!/usr/bin/env bash
