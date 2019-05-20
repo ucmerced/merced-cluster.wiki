@@ -2,4 +2,4 @@
 
 <p>The MERCED cluster policies are overseen by the Committee on Research Computing (CoRC) which is currently chaired by applied mathematics professor <a href="https://www.ucmerced.edu/content/suzanne-s-sindi" target="_blank">Dr. Suzanne S. Sindi</a>.</p>
 
-<p>If you have a question about the MERCED cluster or computing at UC Merced in general, feel free to reach out over email or come to one of the&nbsp;<a href="http://hpcwiki.ucmerced.edu/knowledgebase/how-to-get-help-using-the-merced-cluster/">HPC Open Office Hours.</a></p>
+<p>If you have a question about the MERCED cluster or computing at UC Merced in general, feel free to reach out over email or come to one of the&nbsp;HPC Open Office Hours.</a></p>
