@@ -1,4 +1,4 @@
-# Running LAMMPS on merced
+# Running LAMMPS on MERCED
 
 Since 2019 we recommend a new way to run LAMMPS on the merced cluster. This new method have several advantages: 
 
@@ -12,7 +12,7 @@ Here is the procedure; for legacy way of using lammps see at the end of this pag
 
 ## Use Lammps using Conda. 
 
-### Do once on your merced account
+### Do once on your MERCED account
 
 ```
 module load anaconda3
