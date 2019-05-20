@@ -8,9 +8,9 @@ Since 2019 we recommend a new way to run LAMMPS on the merced cluster. This new 
 
 We do recommend using [Anaconda] and [Conda-Forge](https://github.com/conda-forge/lammps-feedstock) to install and run LAMMPS. 
 
-Here is the procedure; for legacy way of using lammps see at the end of this page. 
+Here is the procedure; for legacy way of using LAMMPS see at the end of this page. 
 
-## Use Lammps using Conda. 
+## Use LAMMPS using Conda. 
 
 ### Do once on your MERCED account
 
@@ -19,7 +19,7 @@ module load anaconda3
 conda config --add channels conda-forge
 ```
 
-### Do once per different lammps version you wish to use
+### Do once per different LAMMPS version you wish to use
 
 
 ```
@@ -30,7 +30,7 @@ You know have an environment called  `lammps` in which latest lammps is installe
 
 ### Submission scripts
 
-Add the fllowing at the top of your submission scripts to use the installed lammps: 
+Add the following at the top of your submission scripts to use the installed LAMMPS: 
 
 ```
 module load anaconda3
@@ -39,18 +39,18 @@ source activate lammps
 
 Now all the `lmp_mpi` and `lmp_serial` calls will use LAMMPS as installed in the lammps environment. 
 
-You can create multiple environment with multiple version of lammps and use identical commands to install the same version of lammps on your own machine. 
+You can create multiple environment with multiple version of LAMMPS and use identical commands to install the same version of LAMMPS on your own machine. 
 
 You can read how to manage your own conda environment with the [conda documentation](https://github.com/conda-forge/lammps-feedstock), simply issue a <code>module load anaconda3</code>, and follow the instructions to create/activate environments. </p>
 
 
-# Legacy Lammps installation/
+# Legacy LAMMPS installation/
 
 
 Old version of [LAMMPS](https://lammps.sandia.gov/) has been keep on MERCED cluster as a module and can be loaded using</p>
 ## Loading LAMMPS
 
-You can load a specific verion of lammps with the `module load lammps/lammpsXYZ` command, where XYZ is LAMMPS version
+You can load a specific version of LAMMPS with the `module load lammps/lammpsXYZ` command, where XYZ is LAMMPS version
 
 ## LAMMPS18 and more recent ##
 
