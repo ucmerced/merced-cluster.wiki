@@ -78,6 +78,8 @@ such as gnuplot, gimp, etc. For more information using x-terminals for such
 uses, contact the MERCED system administration team by e-mail at
 helpdesk@ucmerced.edu.  
 
+# Monitoring MERCED cluster
+You can see the MERCED cluster status at http://merced.ucmerced.edu.
 # Modules
 
 Many software and library packages require specific user environment settings
