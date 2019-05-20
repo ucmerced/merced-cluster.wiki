@@ -17,6 +17,6 @@
 <div><span style="color: #000000;"><span style="font-size: medium;">You may request help in installing academic or commercial software that is properly licensed on Research Computing-managed servers or clusters. For installations on the MERCED Cluster, users may install software in their home directories without prior permission. For global installation on the MERCED Cluster (e.g. access to the software for multiple users), installation on other servers or clusters, or for help in installing software on Research Computing-managed systems, users may request this service via this form.</span></span></div>
 <p>Any other Research Computing requests that do not fall under these categories can be placed by clicking on "Submit a General IT request" in <a id="LPlnk400908" href="https://it.ucmerced.edu/node/1" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable">IT website</a>.</p>
 </div>
-<p>General information regarding MERCED cluster can be found in <a id="LPlnk66824" href="http://hpcwiki.ucmerced.edu/knowledgebase/" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable">HPC Wiki Knowledgebase articles</a> .</p>
+<p>General information regarding MERCED cluster can be found in [HPC Wiki Knowledgebase articles](https://github.com/ucmerced/merced-cluster/wiki)</a> .</p>
 </div>
 </div>
