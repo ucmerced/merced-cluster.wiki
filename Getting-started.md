@@ -1,4 +1,4 @@
-**A Brief Users Guide to the MERCED High Performance Cluster**
+**A Brief User Guide to the MERCED High Performance Cluster**
 
 # Introductory comments
 
@@ -375,7 +375,7 @@ hostname
 datetime
 ```
 
-# About Merced
+# About MERCED
 
 A team of 17 UC Merced faculty prepared and submitted a Major Research
 Instrumentation (MRI) grant to the National Science Foundation (NSF) in early
