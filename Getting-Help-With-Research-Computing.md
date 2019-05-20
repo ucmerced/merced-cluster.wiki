@@ -16,3 +16,16 @@ You may request help in installing academic or commercial software that is prope
 Any other Research Computing requests that do not fall under these categories can be placed by clicking on "Submit a General IT request" in IT website.
 
 General information regarding MERCED cluster can be found in [HPC Wiki articles](https://github.com/ucmerced/merced-cluster/wiki).
+
+**HPC Walk-In Clinics**
+
+Bring your laptop, your code and your questions to the clinic and get expert help, right on the spot. Experienced graduate students are encouraged to come help your peers by mentoring them in HPC tips and tricks. Faculty are also welcome to join.
+Among others, Sarvani Chadalapaka (MERCED System Administrator), Matthias Bussonnier (Research Computing Facilitator) will be available to meet with and help members of the campus research computing community at these sessions.
+
+**WHERE**  <br />
+COB-1 322 (Willow Room)  <br />
+**WHEN**  <br />
+Every Friday @ 10:30 am – 12 pm  <br />
+**Contact Info**  <br />
+schadalapaka@ucmerced.edu  <br />
+mbussonnier@ucmerced.edu  <br />
