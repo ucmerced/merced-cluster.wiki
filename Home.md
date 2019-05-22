@@ -8,7 +8,8 @@ with the Research IT team.
 
 ## Move over to Research Container – May 2019. 
 
- - [May 9th], Scheduled maintnance has been pushed by a week.
+ - [May 9th], Scheduled maintenance has been pushed by a week.
+ - [May 22cd], Scheduled maintenance has been pushed to mid june waiting for critical material delivery. 
 
 Job on Hold  with **ReqNodeNotAvail** and **UnavailableNodes** ? Set a time limit for your job (read below)!
 
