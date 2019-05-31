@@ -15,7 +15,7 @@ Job on Hold  with **ReqNodeNotAvail** and **UnavailableNodes** ? Set a time limi
 
 The MERCED Cluster will Physically Move Over to the [Research Container](https://merced2020.ucmerced.edu/researchserver) (aka MORC) during the month of May. This will lead to a Lower Obtainable Resource for Computing (LORC)during the duration of the move. That is to say the MERCED Cluster will have less cores, and slower disk than usual for about 3 weeks (during the duration of the move). The timeline is approximately the following: 
 
-(Delivery of necessary equipement for the move have been delayed, timeline will likely be delayed)
+(**Delivery of necessary equipement for the move have been delayed, timeline will likely be delayed**)
 
    - May 14th: start wind down of the `long.q`, and `gpu.q`
    - May 23th: Partial `fast.q` and `std.q` : wind-down (mrcd1-32). 
