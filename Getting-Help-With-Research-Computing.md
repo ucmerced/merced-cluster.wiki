@@ -23,7 +23,7 @@ Bring your laptop, your code and your questions to the clinic and get expert hel
 Among others, Sarvani Chadalapaka (MERCED System Administrator), Matthias Bussonnier (Research Computing Facilitator) will be available to meet with and help members of the campus research computing community at these sessions.
 
 **WHERE**  <br />
-COB-1 322 (Willow Room)  <br />
+ACS 306 (Willow Room)  <br />
 **WHEN**  <br />
 Every Friday @ 10:30 am – 12 pm  <br />
 **Contact Info**  <br />
