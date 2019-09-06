@@ -14,7 +14,7 @@ See how to request an account and get started [here](Getting-Started.md)
 Updates:
  - MoRC HAPPENING NOW!! 
    We are setting up Research Container Facility to prepare to move MERCED cluster. 
-   Interested in helping us during the move? Please sign up here: 
+   **Interested in helping us during the move? **Please sign up here: 
    https://docs.google.com/spreadsheets/d/1TtMYK2p60K8UR1HwQrl-8tBJVCldcCLI/edit#gid=728890916
 
  - [May 9th], Scheduled maintenance has been pushed by a week.
