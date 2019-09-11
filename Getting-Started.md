@@ -38,13 +38,11 @@ accounts associated with the non-compliant PI’s group.
 # Getting a MERCED account
 
 The daily maintenance of the MERCED cluster is presently shared by HPC
-Administrator Sarvani Chadalapaka, Director of Cyberinfrastructure and Research
-Computing Jefferey Weekley, chemistry professor Hrant Hratchian and Research
+Administrator Sarvani Chadalapaka, chemistry professor Hrant Hratchian and Research
 Facilitator Matthias Bussonnier. User account requests should be requested as
 shown
 [here](http://hpcwiki.ucmerced.edu/knowledgebase/getting-a-merced-account/) and
-questions/concerns regarding MERCED should be addressed via e-mail at
-`helpdesk@ucmerced.edu`. Accounts and usage of the Merced Cluster is provided
+questions/concerns regarding MERCED. Accounts and usage of the Merced Cluster is provided
 free of charge. 
 
 The standard convention is for new users to be assigned a MERCED usernames
@@ -58,25 +56,46 @@ be accessible at all times by the associated PI.
 
 # Accessing MERCED
 
-The standard method for connecting to MERCED is by Secure Shell (ssh) commands. From a terminal use  A
+The standard method for connecting to MERCED is by Secure Shell (ssh) commands.
+Once you've requested an account you will be provided with your password.
+You will have to change your password on first login. 
 
-```
+## open a terminal application.
+
+On Mac and and linux you can use the built-in terminal application; and windows you can use [WSL]
+
+From a terminal use [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Moba XTERM](https://mobaxterm.mobatek.net/).
+
+```bash
 ssh <username>@merced.ucmerced.edu  
 ```
-or
-```
-ssh -l <username> merced.ucmerced.edu  
-```
 
-Using ssh to connect to MERCED places a user on the login, or head, node. Do
-not run  computationally intensive processes on the head node. File
+Using ssh to connect to MERCED places a user on the login, or head, node. **Do
+not run  computationally intensive processes on the head node**. File
 preparation/editing, compiling, simple analyses, and other low computational
 cost activities are appropriate on the head node, but, again, other types of
 work should be submitted to the cluster via the available queue system.  Users
 may also connect to MERCED using an x-terminal to spawn graphics based programs
 such as gnuplot, gimp, etc. For more information using x-terminals for such
-uses, contact the MERCED system administration team by e-mail at
-helpdesk@ucmerced.edu.  
+uses, contact the MERCED system administration team.
+
+## Getting around. 
+
+In the following we will assume you have some familiarity with linux; if you do not feel free to book a consultation with the IT team; but a lot of resources are available on the internet. 
+
+After login in on the merced cluster you can run the following command to see the available content:
+
+```
+$ ls
+help data scratch
+```
+
+Those are 3 folders that you will start with. 
+ - Store in `data` all that is research grade data that need to be backed-up and safe. 
+ - Put in `scratch` everything that is temporary; all files older than 5 weeks are removed from `scratch`. Use if for jobs checkpoints or similar.
+ - help is the content of [this GitHub repository](https://github.com/ucmerced/merced-cluster) which is regularly synchronized with the cluster. It contains example jobs and tests scripts. 
+
+
 
 # Monitoring MERCED cluster
 You can see the MERCED cluster status at http://merced.ucmerced.edu.
