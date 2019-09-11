@@ -62,9 +62,7 @@ You will have to change your password on first login.
 
 ## open a terminal application.
 
-On Mac and and linux you can use the built-in terminal application; and windows you can use [WSL]
-
-From a terminal use [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Moba XTERM](https://mobaxterm.mobatek.net/).
+On Mac and and linux you can use the built-in terminal application; and windows you can use [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Moba XTERM](https://mobaxterm.mobatek.net/) to open a terminal.
 
 ```bash
 ssh <username>@merced.ucmerced.edu  
@@ -93,7 +91,48 @@ help data scratch
 Those are 3 folders that you will start with. 
  - Store in `data` all that is research grade data that need to be backed-up and safe. 
  - Put in `scratch` everything that is temporary; all files older than 5 weeks are removed from `scratch`. Use if for jobs checkpoints or similar.
- - help is the content of [this GitHub repository](https://github.com/ucmerced/merced-cluster) which is regularly synchronized with the cluster. It contains example jobs and tests scripts. 
+ - help is the content of [this GitHub repository](https://github.com/ucmerced/merced-cluster) which is regularly synchronized with the cluster. It contains examples jobs and tests scripts. 
+
+## Run your first job.
+
+Unlike with your computer you cannot just run a program on a supercomputer. It is a shared resources, so you need to wait in line when running a process for more than a few minutes. 
+
+Let'see how to run our first job. in the `help` folder you will find `projectile.exe` and `sample.sub`. The former one is a compiled binary that compute the trajectory of a projectile, the later is a set of instruction that tell the super computer how to run `projectile.exe`; copy both to your home folder denoted `~`:
+
+```
+$ cp ~/help/projectile.exe ~/
+$ cp ~/help/sample.sub ~/
+```
+
+Let's edit `sample.sub`:
+
+```diff
+ #SBATCH --nodes=1
+ #SBATCH --ntasks=1
+ #SBATCH --cpus-per-task=1
+ #SBATCH --mem-per-cpu=1G
+ #
+ #SBATCH --partition fast.q 
+ #SBATCH --time=0-00:15:00     # 0days 15 minutes
+ #
+ #SBATCH --output=myjob_%j.stdout
+ #
+ #SBATCH --job-name=test
+ #SBATCH --export=ALL
+
+ # This submission file will run a simple set of commands. All stdout will be
+ # captured in mmyjob_XXXX.stdout (as specified in the Slurm command above).
+ # This job file uses a shared-memory parallel environment and requests 1 cores
+ # on a single node.This script loads PGI compiler module named "pgi"
+
+ whoami
+ date
+ module load pgi
+ ./projectile/.exe
+ sleep 600
+```
+
+
 
 
 
