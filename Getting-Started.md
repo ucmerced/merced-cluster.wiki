@@ -126,9 +126,9 @@ Let's edit `sample.sub`:
  # on a single node.This script loads PGI compiler module named "pgi"
 
  whoami
- date
++date
  module load pgi
- ./projectile/.exe
++./projectile/.exe
  sleep 600
 ```
 
