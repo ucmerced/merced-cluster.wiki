@@ -1,20 +1,23 @@
 # Maintenance
 
-Merced cluster was under maintenance from Nov 4th to November 11th; The research IT team wasa trying to solve a number of issues; mostly: 
- - Recurrent "Node Failures" seen by jobs. 
- - The memory on the head node was generating errors and slowing down many processes
- - many software updates were needed on the Head and Compute Node and did require many complete restart of the cluster. 
+Merced cluster was under maintenance from Nov 4th to November 11th; The research IT team was a trying to solve a number of issues; mostly: 
+ - Recurrent "Node Failures" seen by jobs, especially MPI Jobs. 
+ - The Memory on the head node was generating errors and triggering a number of process failure. The rate of the error log was slowing down the disk on the head node. 
+ - Many OS and Software updates were 2+ years old; and were needed on the Head and Compute Node and did require many complete restart of the cluster. 
 
 During the week the Research IT Team has done the following
 
-- Replace RAM on the head node
-- Update CentOS to version 7.7 on the head node and all the compute nodes with the latest version of all the available packages. 
+- Diagnose and Replace RAM on the head node – we haven't seen any RAM error since then. 
+- Update CentOS to version 7.7 (Sept 2019) on the head node and all the compute nodes with the latest version of all the available packages, both normal and security related. Update Cuda on the GPU nodes. 
 - Update the firmware of all the Infiniband switches, and all the network card.
+- Implement group quotas on the main /home mount point. We can change the quotas now without a reboot of the head node. 
+- Configure the cluster to bring itself back online after unexpected shutdown and speedup recovery time. Previously many manual actions had to be taken for the cluster to restart – including physically going to SE2 basement to start the head node. As far as we can tell in case of unexpected cluster reboot; critical components should now come back online on their own. 
+- Some Aging nodes are starting to see hard drive failure (mrcd31, mrcd14, mrcd27), we used part of mrcd14 to fix 31. Mrcd14 is now permanently retired.
+- Network parameters were tweaked on the infiniband fabric and need to be tested. Some inter-nodes communication have been upgraded from 2.5Gb/s to ~20Gb/s
 
-This was necessary for further help from our vendor to diagnose the Slurm Node Failure issues and will be necessary with the move the new research facility once we have taken possession of the new space and attach the new more recent merced nodes. 
+We are still monitoring the cluster, and unfortunately are still seeing the "Node Failures" on many of the nodes, though our experiment during the week appeared to have ruled out hardware issue. With all the OS and firmware up to date we can get back to our vendor to request advices. 
 
-We've also enable enforcing quotas on the main `/home` path on a per-group basis. We will migrate to per-user but this will require further maintenance. We've also run some maintenance on the aging hard drive and tune the network configuration. 
-
+Os Updates were also necessary for the move the new research facility once we have taken possession of the new space and attach the more recent nodes to the cluster. 
 
 
 
