@@ -6,8 +6,12 @@ Jupyter is availlable on the merced head node.
 
 ```
 $ module load anaconda3
-$ conda create -n python3 ipykernel
+$ conda create -n A_Name ipykernel
 ...
 $ source activate python3
-$ python -m ipykernel install --user
+$ python -m ipykernel install --user --name A_Name
 ```
+
+This new environment should appear in your Jupyter environment on Merced; You can can create notebook with this new environment, or change the environment of existing kernel. 
+
+You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
