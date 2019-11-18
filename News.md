@@ -21,9 +21,9 @@ Os Updates were also necessary for the move the new research facility once we ha
 
 ## Next steps
 
-There are still a couple of maintenance task that need to be done on a couple of machines; but do not need the cluster to powered off. In particular all the storage nodes attached to Merced need to be patched and upgraded as well, as some have not seen updates in more than 2 years as well. 
+There are still a couple of maintenance task that need to be done on a couple of machines; but do not need the cluster to be powered off. In particular all the storage nodes attached to Merced need to be patched and upgraded as well, as some have not seen updates in more than 2 years as well. 
 
 We will contact the vendors with respect to nodes failures for advice and further diagnosis. Next step will likely require to update Slurm from current version (17) to latest version (19). Updating Slurm require planning and downtime as well.
 
-As a new login for Merced has been ordered and will need to be set-up; we decided the doing the Slurm update at the same time as the installation of the new login node is the most reasonable course of action. 
+As a new login for Merced has been ordered and will need to be set-up; we think doing the Slurm update at the same time as the installation of the new login node is the most reasonable course of action. 
 
