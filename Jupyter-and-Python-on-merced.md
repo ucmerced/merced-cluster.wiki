@@ -24,20 +24,26 @@ If you need to use the compute nodes, you may want to rely on a library like [Da
 
 You can use any Python library on Merced using conda as stated in the Jupyter section above. 
 
-To create a custom environment to use Python: 
+To create a custom environment to use Python do the following **once** per environment. 
 
 ```
 $ module load anaconda3
 $ conda create -n A_Name python=3.7
 [... snip ... ]
+```
+
+Any time you wish to work in this environment you can do: 
+```
+$ module load anaconda3
 $ source activate A_Name
 (A_Name) $ # use conda or pip to install all the libraries you like.
 ```
 
-In your submit script, do not forget to 
+In your submit script, do not forget to do the following before any command involving Python.
 
 ```
 module load anaconda3
 source activate A_Name
 ```
 
+You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
