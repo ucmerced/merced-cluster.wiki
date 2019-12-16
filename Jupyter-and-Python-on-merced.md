@@ -1,4 +1,4 @@
-Jupyter is availlable on the merced head node. 
+Jupyter is available on the merced head node. 
 
 1) Ask Reaseach IT to opt-in. We'll add your user to the `jupyter` group (`usermod -a -G jupyter <yourusername>`). 
 2) you  can now head to `https://merced.ucmerced.edu/jupyter/` and login with your cluster credentials. 
@@ -19,3 +19,25 @@ You can also update packages in these environment , read more on the [conda docu
 # Avoid running large jobs on the head node. 
 
 If you need to use the compute nodes, you may want to rely on a library like [Dask](https://dask.org/).
+
+# Python on merced
+
+You can use any Python library on Merced using conda as stated in the Jupyter section above. 
+
+To create a custom environment to use Python: 
+
+```
+$ module load anaconda3
+$ conda create -n A_Name python=3.7
+[... snip ... ]
+$ source activate A_Name
+(A_Name) $ # use conda or pip to install all the libraries you like.
+```
+
+In your submit script, do not forget to 
+
+```
+module load anaconda3
+source activate A_Name
+```
+
