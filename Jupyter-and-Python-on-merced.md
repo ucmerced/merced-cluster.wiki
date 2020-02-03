@@ -46,4 +46,4 @@ module load anaconda3
 source activate A_Name
 ```
 
-You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html), we also advise you to use [conda-forge](https://conda-forge.org/) if you need even more recents versions of your Python packages. 
