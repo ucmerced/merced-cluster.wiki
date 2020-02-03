@@ -8,7 +8,7 @@ Jupyter is available on the merced head node.
 $ module load anaconda3
 $ conda create -n A_Name ipykernel
 ...
-$ source activate python3
+$ source activate A_Name
 $ python -m ipykernel install --user --name A_Name
 ```
 
@@ -38,6 +38,8 @@ $ module load anaconda3
 $ source activate A_Name
 (A_Name) $ # use conda or pip to install all the libraries you like.
 ```
+
+Note: `anaconda3` can manage python2 environments;
 
 In your submit script, do not forget to do the following before any command involving Python.
 
