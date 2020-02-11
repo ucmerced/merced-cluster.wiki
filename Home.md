@@ -5,9 +5,9 @@ anything goes wrong we can always fix pages relatively easily. You can also
 [request help](https://it.ucmerced.edu/services?field_service_service_catalog_tid=5)
 with the Research IT team. 
 
-## Getting Started
+## Getting Access for FREE
 
-See how to request an account and get started [here](Getting-Started)
+You can request an account on the Merced cluster free of charge if you are affiliated with the University of California Merced. See how to request an account and get started [here](Getting-Started)
 
 ## First time using the MERCED cluster ? 
 
