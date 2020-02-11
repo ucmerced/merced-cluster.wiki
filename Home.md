@@ -7,7 +7,7 @@ with the Research IT team.
 
 ## Getting Started
 
-See how to request an account and get started [here](Getting-Started.md)
+See how to request an account and get started [here](Getting-Started)
 
 ## First time using the MERCED cluster ? 
 
