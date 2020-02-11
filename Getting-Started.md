@@ -1,11 +1,16 @@
 **A Brief User Guide to the MERCED High Performance Cluster**
 
+# Requesting an account
+
+Request an account via the UC Merced [IT website Research Computing website](https://it.ucmerced.edu/content/new-user-account-merced-cluster-and-other-research-computing-systems). Accounts and Basic usage of the Merced Cluster is provided free of charge. 
+
+
 # Introductory comments
 
 The purpose of this document is to provide a brief introduction to the
 Multi-Environment Research Computer for Exploration and Discovery (MERCED)
 high-performance computing cluster. The MERCED cluster runs with the
-[CentOS](https://www.centos.org/) 7 operating system, a standard flavor of
+[CentOS](https://www.centos.org/) operating system, a standard flavor of
 Linux, and employs the [Slurm](https://slurm.schedmd.com/) job scheduler and
 queueing system to manage job runs. General use details for CentOS, Linux, and
 Slurm are widely available on the world-wide-web. With this in mind, the goal
@@ -39,10 +44,7 @@ accounts associated with the non-compliant PI’s group.
 
 The daily maintenance of the MERCED cluster is presently shared by HPC
 Administrator Sarvani Chadalapaka, chemistry professor Hrant Hratchian and Research
-Facilitator Matthias Bussonnier. User account requests should be requested as
-shown
-[here](http://hpcwiki.ucmerced.edu/knowledgebase/getting-a-merced-account/) and
-questions/concerns regarding MERCED. Accounts and usage of the Merced Cluster is provided
+Facilitator Matthias Bussonnier. Accounts and usage of the Merced Cluster is provided
 free of charge. 
 
 The standard convention is for new users to be assigned a MERCED usernames
@@ -59,6 +61,8 @@ be accessible at all times by the associated PI.
 The standard method for connecting to MERCED is by Secure Shell (ssh) commands.
 Once you've requested an account you will be provided with your password.
 You will have to change your password on first login. 
+
+You can request for your account to have access to Jupyter and the JupyterHub instance for access via a web-browser.
 
 ## open a terminal application.
 
