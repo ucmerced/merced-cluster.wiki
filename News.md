@@ -1,3 +1,15 @@
+# March 30, 2020
+
+Cluster have been moved to the research container.
+ - Original plan was week of week of March 16, 
+ - COVID-19 affected time contractors could spend on site, which added delay.
+ - One of the Uninterrupted Power Supply battery leaked which made the Research Container Unsafe to enter on Mon and Tue 22 and 23. 
+ - Contractors finished the move on Friday 27. 
+ - We finish reconfiguration and basic testing of the cluster on Monday 30th, morning and reenabled Slurm and login for everybody. 
+ - Storage nodes (Medusozoa, Tibet, QSB, ....) arer nont currently guarantied to work
+
+
+
 # November 2019 Maintenance
 
 Merced cluster was under maintenance from Nov 4th to November 11th; The research IT team was a trying to solve a number of issues; mostly: 
