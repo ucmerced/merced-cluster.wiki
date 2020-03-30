@@ -1,4 +1,8 @@
+[NEWS](https://github.com/ucmerced/merced-cluster/wiki/News)
+
 **Table of contents**
+
+
 
 * [Getting Started](https://github.com/ucmerced/merced-cluster/wiki/Getting-Started)
    * [Getting a MERCED account](https://github.com/ucmerced/merced-cluster/wiki/Getting-Started#getting-a-merced-account)
