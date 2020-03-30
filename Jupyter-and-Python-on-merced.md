@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 Jupyter is available on the merced head node. 
 
 1) Ask Reaseach IT to opt-in. We'll add your user to the `jupyter` group (`usermod -a -G jupyter <yourusername>`). 
