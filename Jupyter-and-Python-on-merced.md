@@ -82,7 +82,12 @@ Now you can `scale` your cluster by asking for example 4 workers with above conf
 cluster.scale(jobs=4) 
 ```
 
-Now you can create clients who will use those workers.
+Now you can create clients who will use those workers:
+
+```
+from dask.distributed import Client
+client = Client(cluster)
+```
 
 
 ## TIP: run the same code on merced and your laptop
@@ -98,4 +103,17 @@ else:
 from dask.distributed import Client
 client = Client(cluster)
 ```
+
+## Pre-emptible queue.
+
+If you are doing interactive work you may leave the workers idle for most of the time, preventing others to use resources. At the same time it would be great to use many core and a lot of RAM. 
+
+We are thus experimenting with a preemptible queue on Merced. 
+
+The preemptible queue works as follow: 
+
+ - By submitting something on `preempt.q` you will have far few restrictions than on other queues with the understanding that if another job comes around and needs the resources your job has 30 seconds to finish what it is doing and will otherwise get killed and resources taken over.
+
+As Dask is resilient to individual worker failure, this make it a perfect candidate for initeractive exploratory work.
+
 
