@@ -1,6 +1,4 @@
-[[_TOC_]]
-
-Jupyter is available on the merced head node. 
+Jupyter is available on the Merced head node. 
 
 1) Ask Reaseach IT to opt-in. We'll add your user to the `jupyter` group (`usermod -a -G jupyter <yourusername>`). 
 2) you  can now head to `https://merced.ucmerced.edu/jupyter/` and login with your cluster credentials. 
@@ -51,3 +49,53 @@ source activate A_Name
 ```
 
 You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html), we also advise you to use [conda-forge](https://conda-forge.org/) if you need even more recents versions of your Python packages. 
+
+
+# (Interactive) Python parallel computing with Dask on Merced. 
+
+If you are using Jupyter and/or Python on Merced, you may want to do some parallel computation, even with interactive work. 
+
+We recommend to install and setup [Dask](https://dask.org/) to do so.  Dask will provide you with workers that can run on the compute node while your interactive session can be on the head node. One advantage is that you can use Dask on your personal computer and only need minimal to no changes to run on merced. 
+
+## STEP 1 Get familiar with Dask.
+
+You need to know how to work with dask and to create a dask `client`. Refer to [dask]() documentation.
+
+## STEP 2 
+
+On merced you want to have access to
+[dask_jobqueue](https://jobqueue.dask.org/en/latest/generated/dask_jobqueue.SLURMCluster.html) and SLURMSluster. Instead of creating a client without any parameter start with the following:
+
+```
+from dask_jobqueue import SLURMCluster
+cluster = SLURMCluster(
+    queue='fast.q', # or std.q, preempt.q, gpu.q...
+    project="",
+    cores=1, #  up to 24
+    memory="10 GB" # up to 240 on merced.
+)
+```
+
+Now you can `scale` your cluster by asking for example 4 workers with above configuration.
+
+```
+cluster.scale(jobs=4) 
+```
+
+Now you can create clients who will use those workers.
+
+
+## TIP: run the same code on merced and your laptop
+```
+import socket
+hostname = socket.gethostname()
+if hostname.startswith('merced') or hostname.startswith('mrcd'):
+    from dask_jobqueue import SLURMCluster
+    cluster = SLURMCluster(...)
+else:
+    cluster = None
+
+from dask.distributed import Client
+client = Client(cluster)
+```
+
