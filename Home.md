@@ -1,3 +1,7 @@
+# Follow the latest news.
+
+https://github.com/ucmerced/merced-cluster/wiki/News
+
 # Welcome to the MERCED-Cluster wiki!
 
 Feel free to edit these pages, all previous version are kept forever so if
