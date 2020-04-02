@@ -1,3 +1,5 @@
+# April 2, 2020
+HPC Walk-In Schedule: Fridays 10:30 am - 12 noon PT. Zoom Coordinates on MERCED cluster login screen.
 # March 30, 2020
 
 Cluster have been moved to the research container.
