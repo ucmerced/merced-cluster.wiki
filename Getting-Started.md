@@ -237,17 +237,17 @@ corresponding       to     &lt;mod_1&gt;      and      loads
 # Software and libraries
 
 MERCED offers a number of software packages and libraries for all users. A
-complete catalogue of software and libraries available on MERCED is being
+complete catalog of software and libraries available on MERCED is being
 developed and will be made available in the near future. The command  `module
 avail` can be used to see a full list of available Modules Environments
 packages, which provides a near complete list of shared packages. Additionally,
 users may build code locally in one’s account so long as such codes and usage
 are consistent with applicable Federal law, State law, and University policies.
 Note that code and data placed on MERCED by a user can be shared with all
-members of the relevant PI user group by setting desired read, write, and or
+members of the relevant PI user group by setting the desired read, write, and or
 executable permissions. For example, if a user in UC Merced Prof. Suzanne
 Sindi’s group has built an executable program named our_program that others in
-the group wish to use, the command  `ls -l`  can be used to check on user
+the group wish to use, the command  `ls -l`  can be used to check on the user
 group assignment and permissions. If the program is not assigned to the
 ucm_ssindi user group and/or the user group does not have executable
 permission, the owner can use the following commands from within the directory
@@ -269,11 +269,11 @@ required wall time of the submitted job. The fourth available queue is the
 gpu.q queue. Requesting this queue is necessary for calculations that require a
 node with GPUs. If a submitted job does not complete before reaching the
 maximum wall time limit, the queue system will terminate the calculation. In an
-effort to provide balanced access to compute cycles on MERCED, the course queue
+effort to provide a balanced access to compute cycles on MERCED, the course queue
 resource limitations and user-level queue resource limitations become
 increasingly restrictive. Therefore, users are advised to use the most limiting
-queue that satisfies their computational need. In other words, users should not
-default their work to long.q. It is essential for best use of MERCED that users
+queue that satisfies their computational needs. In other words, users should not
+default their work to long.q. It is essential for the best use of MERCED that users
 develop an awareness of their resource needs.
 
 <table>
@@ -420,7 +420,7 @@ _Typical use of the queue system begins by writing a submission script that will
 #SBATCH --mail-type=ALL  
 #SBATCH --nodes=1  
 #SBATCH --ntasks=20  
-##SBATCH --A  
+#SBATCH -A
 #SBATCH -p std.q  
 #SBATCH --mem=96G  
 #SBATCH --time=0-00:15:00 # 15 minutes  
