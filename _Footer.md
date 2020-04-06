@@ -18,6 +18,7 @@
 * [Introduction to Slurm](https://github.com/ucmerced/merced-cluster/wiki/Introduction-to-Slurm)
 * [Jupyter and Python on merced](https://github.com/ucmerced/merced-cluster/wiki/Jupyter-and-Python-on-merced)
    * [Python on merced](https://github.com/ucmerced/merced-cluster/wiki/Jupyter-and-Python-on-merced#python-on-merced)
+   * [Parallel INteractive Python with Dask](https://github.com/ucmerced/merced-cluster/wiki/Jupyter-and-Python-on-merced#interactive-python-parallel-computing-with-dask-on-merced)
 * [Running R on MERCED](https://github.com/ucmerced/merced-cluster/wiki/Running-R-on-MERCED)
    * [How to create a virtual environment and install R into it?](https://github.com/ucmerced/merced-cluster/wiki/Running-R-on-MERCED#how-to-create-a-virtual-environment-and-install-r-into-it)
    * [Running R across multiple nodes](https://github.com/ucmerced/merced-cluster/wiki/Running-R-on-MERCED#running-r-across-multiple-nodes)
