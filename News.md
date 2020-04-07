@@ -1,3 +1,17 @@
+#April 06, 2020
+**Update on QSB Storage**
+Dear Research Computing Users,                             
+
+We hope you are doing well. We have received several questions about why QSBStorage is not currently accessible through MERCED. The Research Computing team identified malicious software running on QSBStorage so we did not mount it when we brought MERCED back on-line.
+
+Our team is actively working to restore QSBStorage, but in order to do so safely involves migrating all data to a newer storage system, reinstalling the OS on QSBStorage and copying the data back to the storage unit.
+
+We will keep you posted on our progress, and anticipate to have QSBStorage back online by the week of April 20th. As always, please direct any questions/comments to Co-Directors Hrant P. Hratchian and myself.
+
+Take care and stay safe/healthy,
+
+Suzanne
+
 # April 2, 2020
 HPC Walk-In Schedule: Fridays 10:30 am - 12 noon PT. Zoom Coordinates on MERCED cluster login screen.
 # March 30, 2020
