@@ -30,4 +30,4 @@ WinSCP can cooperate with PuTTY/MobaXterm software.
 
 **Third Party sftp client**
 
-If you are on Windows or Ubuntu, you can use [FileZilla](https://filezilla-project.org/) to transfer files as easy as drag and drop!
+You can use [FileZilla](https://filezilla-project.org/) (Linux and Windows) or [Cyberduck](https://filezilla-project.org/) (MacOS and Windows) to transfer files as easy as drag and drop!
