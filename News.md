@@ -1,3 +1,7 @@
+**#April 17, 2020**
+Change in HPC walk-in hours for this week: 10:30 am - 11:30 am 
+Regular timings: 10:30 am - 12 noon
+
 **#April 15,2020**
 ***** Update on MERCED Cluster VPN Access *****
 
