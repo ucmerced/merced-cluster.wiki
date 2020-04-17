@@ -1,5 +1,14 @@
+**#April 15,2020**
+***** Update on MERCED Cluster VPN Access *****
+
+Hi Research Computing Users,
+
+As you might have noticed, MERCED cluster is temporarily not needing users to be on VPN to access. However, Research Computing team is working to address that issue and requiring users to be on VPN to access MERCED cluster. 
+
+This work should not be disruptive; If you are logged into MERCED cluster today at around 5 pm, you MAY notice brief 3-5 second interruptions in connection to MERCED cluster. 
+
 #April 06, 2020
-**Update on QSB Storage**
+***** Update on QSB Storage *****
 Dear Research Computing Users,                             
 
 We hope you are doing well. We have received several questions about why QSBStorage is not currently accessible through MERCED. The Research Computing team identified malicious software running on QSBStorage so we did not mount it when we brought MERCED back on-line.
