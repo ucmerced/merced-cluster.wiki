@@ -1,3 +1,19 @@
+** #April 17, 2020 **
+** QSB Storage is Back on MERCED **
+Dear QSB Storage Users,
+
+We hope you are doing well.
+
+We are pleased to report that the QSB storage directory is once again accessible on the MERCED cluster. We encourage you to report any issues or concerns to our team.
+
+In addition to bringing QSB storage back we added 2 Solid State Drives on QSB which should mean writing to QSB storage is a bit faster.
+
+Finally, a note about file systems. The performance of most file systems decreases significantly when there are with huge numbers of small files. If you had a directory like this on QSB storage, your work is still there but it might have been put into a tar archive. 
+
+Thanks to CIRT team members Matthias Bussonnier and Jeff Pedro for working to get this job done ahead of schedule.
+
+Let us know if you have any questions.
+
 **#April 17, 2020**
 Change in HPC walk-in hours for this week: 10:30 am - 11:30 am 
 Regular timings: 10:30 am - 12 noon
