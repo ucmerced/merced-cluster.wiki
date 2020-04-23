@@ -1,5 +1,11 @@
-**** #April 17, 2020 ****
-**** QSB Storage is Back on MERCED ****
+# April 23, 2020
+## New login node for MERCED cluster
+MERCED has a new login node ! Want to help testing it ? Try            
+ssh YOURUSERNAME@mrcdlogin with MERCED password and report any issues 
+***
+
+#April 17, 2020
+## QSB Storage is Back on MERCED
 
 Dear QSB Storage Users,
 
@@ -15,12 +21,16 @@ Thanks to CIRT team members Matthias Bussonnier and Jeff Pedro for working to ge
 
 Let us know if you have any questions.
 
+***
+
 **#April 17, 2020**
 Change in HPC walk-in hours for this week: 10:30 am - 11:30 am 
 Regular timings: 10:30 am - 12 noon
 
-**#April 15,2020**
-***** Update on MERCED Cluster VPN Access *****
+***
+
+#April 15,2020
+## Update on MERCED Cluster VPN Access
 
 Hi Research Computing Users,
 
@@ -28,8 +38,10 @@ As you might have noticed, MERCED cluster is temporarily not needing users to be
 
 This work should not be disruptive; If you are logged into MERCED cluster today at around 5 pm, you MAY notice brief 3-5 second interruptions in connection to MERCED cluster. 
 
-#April 06, 2020
-***** Update on QSB Storage *****
+***
+
+# April 06, 2020
+## Update on QSB Storage
 Dear Research Computing Users,                             
 
 We hope you are doing well. We have received several questions about why QSBStorage is not currently accessible through MERCED. The Research Computing team identified malicious software running on QSBStorage so we did not mount it when we brought MERCED back on-line.
@@ -40,7 +52,7 @@ We will keep you posted on our progress, and anticipate to have QSBStorage back 
 
 Take care and stay safe/healthy,
 
-Suzanne
+***
 
 # April 2, 2020
 HPC Walk-In Schedule: Fridays 10:30 am - 12 noon PT. Zoom Coordinates on MERCED cluster login screen.
