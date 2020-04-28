@@ -1,3 +1,19 @@
+# April 28, 2020
+## Node failure errors
+Dear MERCED cluster users,
+We hope you continue to be healthy and safe.
+As some of you have noticed and reported, we are having communication issues on the MERCED cluster between the compute nodes and the slurm scheduler which allocates cluster resources. (The message in slurm error logs in these instances will indicate incorrectly that there is a "NODE FAILURE" see below for error message.)
+Our Research IT team is working with the cluster vendors to correct these errors. We will let you know when these errors have been resolved. 
+You can continue to use the cluster but be sure to watch error and output logs.
+We apologize for the disruption to your research. 
+Thank you for your patience as we work to resolve this.
+Best,
+Suzanne Sindi & Hrant Hratchian
+Error Message:
+*** JOB ID ON mrcdXY CANCELLED AT 2020-04-27TXXXX DUE TO NODE FAILURE, SEE SLURMCTLD LOG FOR DETAILS ***
+
+***
+
 # April 23, 2020
 ## New login node for MERCED cluster
 MERCED has a new login node ! Want to help testing it ? Try            
