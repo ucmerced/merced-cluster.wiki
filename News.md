@@ -1,3 +1,11 @@
+# May 3, 2020
+## Update on node failure errors
+As some of you might have noticed, there was a brief outage on MERCED cluster earlier today. Research Computing staff has identified and resolved the issue along with completing the tasks associated with scheduled emergency maintenance for the cluster.
+At this point, we expect MERCED to operate normally but will continue to monitor the situation closely over the weekend.
+What this means for you?
+You can login to the cluster and run your jobs on the cluster as usual. Please let us know if you see any issues in doing so.
+***
+
 # April 28, 2020
 ## Node failure errors
 As some of you have noticed and reported, we are having communication issues on the MERCED cluster between the compute nodes and the slurm scheduler, which allocates cluster resources. (The message in slurm error logs in these instances will indicate incorrectly that there is a "NODE FAILURE" see below for error message.)
