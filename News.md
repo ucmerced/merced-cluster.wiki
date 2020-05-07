@@ -1,3 +1,21 @@
+# May 7 2020
+## Change in zoom-in hours schedule for Spring 2020
+HPC ZOOM-IN HOURS SPRING 2020 !!
+
+The objective of walk-in sessions is to expand the use of high-performance computing on campus (including the MERCED cluster) and develop our research computing community.
+These sessions are meant for answering user questions regarding the MERCED cluster or other research computing concerns.
+Drop by the zoom hours, say hi to us and/or ask us HPC questions.
+
+**When?**  10:30 am - 11:10 am (just for 05/08/2020, 05/15/2020)
+Summer-2020 zoom-in sessions hours TBA.
+**Where?** See MERCED cluster MoTD
+All students, postdocs, staff, and faculty are welcome to attend and bring questions.
+Among others, Sarvani Chadalapaka (MERCED System Administrator), and Matthias Bussonnier (Research Computing Facilitator) will be available to meet with and help members of the campus research computing community at these sessions.
+See you all on Friday!
+Happy Computing!
+
+***
+
 # May 3, 2020
 ## Update on node failure errors
 As some of you might have noticed, there was a brief outage on MERCED cluster earlier today. Research Computing staff has identified and resolved the issue along with completing the tasks associated with scheduled emergency maintenance for the cluster.
