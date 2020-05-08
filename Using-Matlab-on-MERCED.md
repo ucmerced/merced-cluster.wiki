@@ -31,7 +31,7 @@ Users can also run theit Matlab script as a job on MERCED. Here is the SLURM sub
 #! /bin/bash
 
 ##SBATCH --nodes=1
-#SBATCH --ntasks=250
+#SBATCH --ntasks=24    # users could ask a max of 20 / 24 / 48 cores per node depending on MERCED hardware configuration
 #SBATCH -p fast.q 
 #SBATCH --mem-per-cpu=96G
 ##SBATCH --time=0-00:15:00     # 15 minutes
