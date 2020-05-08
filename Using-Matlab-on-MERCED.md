@@ -59,7 +59,7 @@ matlab -nodisplay -nodesktop -nosplash -r "ver; exit;"
 matlab -nodisplay -nodesktop -nosplash -r "license('test', 'optimization_toolbox'); exit;"
 
 # example 3
-matlab -nodisplay -nodesktop -nosplash -logile /path/to/test_matlab.log < test_matlab.m
+matlab -nodisplay -nodesktop -nosplash -logfile /path/to/test_matlab.log < test_matlab.m
 ```
 
 Users can supply `-h` parameter to `matlab` to review all input parameters to `matlab` command i.e. `matlab -h`.
