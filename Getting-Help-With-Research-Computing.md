@@ -22,8 +22,7 @@ General information regarding MERCED cluster can be found in [HPC Wiki articles]
 Bring your laptop, your code and your questions to the clinic and get expert help, right on the spot. Experienced graduate students are encouraged to come help your peers by mentoring them in HPC tips and tricks. Faculty are also welcome to join.
 Among others, Sarvani Chadalapaka (MERCED System Administrator), Matthias Bussonnier (Research Computing Facilitator) will be available to meet with and help members of the campus research computing community at these sessions.
 
-**WHERE**  <br />
- <br />
+**WHERE**  <br />Zoom coordinates: On MERCED cluster login page <br />
 **WHEN**  <br />
 Every Monday and Thursday from 2 pm to 3 pm             |
  <br />
