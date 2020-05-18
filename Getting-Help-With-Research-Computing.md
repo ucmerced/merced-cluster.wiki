@@ -23,7 +23,7 @@ Bring your laptop, your code and your questions to the clinic and get expert hel
 Among others, Sarvani Chadalapaka (MERCED System Administrator), Matthias Bussonnier (Research Computing Facilitator) will be available to meet with and help members of the campus research computing community at these sessions.
 
 **WHERE**  <br />
-Zoom URL:https://ucmerced.zoom.us/j/644790605  <br />
+ <br />
 **WHEN**  <br />
 Every Monday and Thursday from 2 pm to 3 pm             |
  <br />
