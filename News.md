@@ -1,3 +1,10 @@
+# May 18 2020
+## Change in zoom-in hours schedule for Summer 2020 
+
+Attend HPC  walk-in sessions: Every Monday and Thursday from 2 pm to 3 pm             |
+| Zoom URL:https://ucmerced.zoom.us/j/644790605
+
+
 # May 7 2020
 ## Change in zoom-in hours schedule for Spring 2020
 HPC ZOOM-IN HOURS SPRING 2020 !!
