@@ -2,7 +2,7 @@
 ## Change in zoom-in hours schedule for Summer 2020 
 
 Attend HPC  walk-in sessions: Every Monday and Thursday from 2 pm to 3 pm     
-Zoom coordinates: On MERCED cluster login page"        |
+Zoom coordinates: On MERCED cluster login page        |
 
 
 
