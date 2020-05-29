@@ -1,3 +1,26 @@
+# May 29 2020
+## MERCED Cluster not accessible
+Dear Research Computing Users,
+
+Due to a water leak in Science and Engineering 2, Facilities has disconnected the power to the main network distribution facility, disrupting network service to the entire building. OIT is on site assessing the situation. 
+
+What does this mean for MERCED cluster users?
+
+MERCED Cluster is inaccessible via ssh to users. MERCED Cluster is still powered on and is running jobs but users cannot connect to the cluster to review their results or submit new jobs until the network is back online and water leak issue has been resolved.
+
+Please keep an eye out for this email thread for updates. 
+You can get official OIT updates at  https://twitter.com/ucmit .
+Also, you can see MERCED cluster news here: https://github.com/ucmerced/merced-cluster/wiki/News
+
+Thank you for your patience in this time!
+
+
+
+Please stay safe, stay indoors during this time!
+
+
+***
+
 # May 18 2020
 ## Change in zoom-in hours schedule for Summer 2020 
 
