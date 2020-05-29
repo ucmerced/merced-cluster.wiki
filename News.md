@@ -1,3 +1,15 @@
+# May 29 2020 4:30 pm
+## Update: MERCED Cluster not accessible
+Update:
+
+Facilities has addressed the water leak in SE2 and has restored power to the space. However, OIT power distribution equipment was damaged and is in the process of being replaced. 
+
+MERCED cluster still not accessible via network.
+
+Another update will be provided by 6pm.
+
+***
+
 # May 29 2020
 ## MERCED Cluster not accessible
 Dear Research Computing Users,
