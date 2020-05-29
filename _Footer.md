@@ -33,6 +33,6 @@
 * [General Linux Resources](https://github.com/ucmerced/merced-cluster/wiki/General-Linux-Resources)
 * [Training Resources](https://github.com/ucmerced/merced-cluster/wiki/Training-Resources)
 * [Incidents](https://github.com/ucmerced/merced-cluster/wiki/Incidents)
-* [News](https://github.com/ucmerced/merced-cluster/wiki/News)
+
 * [People](https://github.com/ucmerced/merced-cluster/wiki/People)
 * [Accessing XSEDE and HPC@UC Computing Resources](https://github.com/ucmerced/merced-cluster/wiki/Accessing-XSEDE-and-HPC@UC-Computing-Resources)
