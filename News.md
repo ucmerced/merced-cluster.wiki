@@ -1,3 +1,19 @@
+# June 3 2020 
+## do_IRQ messages on MERCED Cluster
+Hope you're doing well and are keeping safe.
+
+As some of you might have noticed, occasionally these messages are showing up on MERCED cluster command line -
+
+kernel:do_IRQ: 2.88 No irq handler for vector (irq -1)
+
+Until we can reboot the head node during the next maintenance cycle, the "do_IRQ" messages are not a sign of any kind of issue and will not damage or impede the system if they are present and these messages can be ignored (I know they're inconvenient BUT they are not harmful).
+
+Sorry for the inconvenience and thank you for your cooperation.
+***
+
+# May 29 2020 7 pm
+## MERCED Cluster Online 
+MERCED Cluster should be fully functional and operational now.
 # May 29 2020 4:30 pm
 ## Update: MERCED Cluster not accessible
 Update:
