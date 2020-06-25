@@ -17,3 +17,12 @@ You can request an account on the Merced cluster free of charge if you are affil
 
 First you need to [request an account](https://it.ucmerced.edu/content/merced-cluster-new-user-account), then we recommend for you to continue with [[Getting Started]] then [[Introduction to slurm]]. 
 For further assistance, please see [Getting Help Section](https://github.com/ucmerced/merced-cluster/wiki/Getting-Help-With-Research-Computing)
+
+---
+
+# Wiki Contributors
+* [Matthias Bussonnier](https://github.com/Carreau)
+* [Sarvani Chadalapaka](https://github.com/schadalapaka)
+* [Akshay Paropkari](https://github.com/akshayparopkari)
+* [Graham Goodwin](https://github.com/ggoodwin92)
+* You could be next...
