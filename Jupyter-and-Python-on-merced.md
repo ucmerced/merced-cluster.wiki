@@ -70,7 +70,6 @@ On merced you want to have access to
 from dask_jobqueue import SLURMCluster
 cluster = SLURMCluster(
     queue='fast.q', # or std.q, preempt.q, gpu.q...
-    project="",
     cores=1, #  up to 24
     memory="10 GB" # up to 240 on merced.
 )
