@@ -25,3 +25,23 @@ Starting August 1st 2019, every week any content in `scratch` older than five
 weeks will be removed from user's `scratch` data, and subsequently deleted.
 Depending of overall cluster usage, a grace period where files can be recovered
 will be available but is not guarantied.
+
+# Data Storage and Preservation Practices
+
+**Recommendations from UC Merced Library Research Data Curation.**
+
+## Storage
+
+Active data management is a key component of research data management and should be addressed in your data management plan. Active data are the data that you are currently working with for your research project(s), whether you are collecting them, analyzing them, or anything else. There are some key best practices for research data storage.
+
+1. Keep multiple backups of all your data and project documentation
+2. Local computers should only serve as temporary storage for your files
+3. Cloud storage, such as Box, can be a useful tool for longer term storage
+
+## Preservation
+
+[Dryad](https://datadryad.org/stash) is the default general-purpose repository for UC researchers who want to deposit data for long-term preservation. Dryad will assign a unique DOI to each dataset and link it to its associated publication (by DOI), to the researcher (by ORCID), and to the researcher's institution (by ROR).
+
+[Merritt](https://merritt.cdlib.org/) is a repository service that allows UC researchers to create a "dark" archive of data and other digital content for long-term preservation. Any data deposited in Merritt is replicated at different storage locations and monitored for preservation purposes. You can choose to restrict access to data stored in Merritt or to share your data via a direct link.
+
+The San Diego Supercomputer Center (SDSC) offers [cloud storage](https://www.sdsc.edu/services/ci/cloud.html) for researchers at affordable, competitively-priced rates
