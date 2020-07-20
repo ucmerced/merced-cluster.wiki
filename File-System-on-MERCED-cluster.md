@@ -1,18 +1,18 @@
-Users on MERCED have three places to store files: home, scratch, and data.
+Users on MERCED have three places to store files: `home`, `scratch`, and `data`.
 
-The scratch and data directories are mirrored in your home directory via
-symbolic links. While at this point (May 20,2019), we have 20GB quota on user
-home spaces, this is likely to change in the future.
+The `scratch` and `data` directories are mirrored in your home directory via
+symbolic links. Individual users have 20GB quota on user `home` spaces with a
+total storage quota of 200 GB for each research group.
 
-It is best to keep larger files in data and scratch (e.g. the actual
+It is best to keep larger files in `data` and `scratch` (e.g. the actual
 directories in which you run jobs and create outputs), and source code,
-executables, and other things you want backed up in home. If you would care if
-it got deleted, make another backup yourself, just in case.
+executables, and other things you want backed up in `home`. If you would care if
+it got deleted, make another backup on your local storage.
 
-Do not write files directly to /tmp on the head node (e.g. in data analysis
+Do not write files directly to `/tmp` on the head node (e.g. in data analysis
 after a run), as this may fill up disk space on the head node and cause trouble
 for everyone. Instead, use your own scratch directory for temporary files. Some
-codes may use /tmp by default and need to have the appropriate scratch
+codes may use `/tmp` by default and need to have the appropriate scratch
 directory configured.
 
 # Scratch Purging Policy
