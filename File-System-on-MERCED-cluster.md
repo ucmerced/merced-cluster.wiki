@@ -44,4 +44,4 @@ Active data management is a key component of research data management and should
 
 [Merritt](https://merritt.cdlib.org/) is a repository service that allows UC researchers to create a "dark" archive of data and other digital content for long-term preservation. Any data deposited in Merritt is replicated at different storage locations and monitored for preservation purposes. You can choose to restrict access to data stored in Merritt or to share your data via a direct link.
 
-The San Diego Supercomputer Center (SDSC) offers [cloud storage](https://www.sdsc.edu/services/ci/cloud.html) for researchers at affordable, competitively-priced rates. Cloud Storage rate is $32.16/TB/month as of July 2020.
+The San Diego Supercomputer Center (SDSC) offers [cloud storage](https://www.sdsc.edu/services/ci/cloud.html) for researchers at affordable, competitively-priced UC rates. SDSC cloud storage monthly rate is `$32.16 / TB`, as of July 2020.
