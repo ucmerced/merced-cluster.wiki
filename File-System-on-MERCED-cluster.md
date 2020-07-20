@@ -1,8 +1,8 @@
 Users on MERCED have three places to store files: `home`, `scratch`, and `data`.
 
 The `scratch` and `data` directories are mirrored in your home directory via
-symbolic links. Individual users have 20GB quota on user `home` spaces with a
-total storage quota of 200 GB for each research group.
+symbolic links. Individual users have **20 GB** quota on user `home` spaces with a
+total storage quota of **200 GB** for each research group.
 
 It is best to keep larger files in `data` and `scratch` (e.g. the actual
 directories in which you run jobs and create outputs), and source code,
