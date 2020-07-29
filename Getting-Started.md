@@ -477,9 +477,8 @@ easily adapted to standard queues offered at most supercomputer environments;
 long communication delays; and (4) the capacity to train students on a full set
 of computational skills needed to be competitive for jobs as independent
 researchers. We also note that demonstrated software integrity, stability, and
-scalability are often a required component of
-alloca[Merced_Cluster_UserManual_Slurm_8July2018](http://hpcwiki.ucmerced.edu/wp-content/uploads/2018/07/Merced_Cluster_UserManual_Slurm.pdf)tion
-requests at major supercomputer sites. The MERCED cluster will provide the
+scalability are often a required component of allocation requests at major
+supercomputer sites. The MERCED cluster will provide the
 necessary resources to carry out such validation studies locally at UC Merced.
 Finally, the MERCED cluster will provide outstanding support for training and
 education. As mentioned above, HPC related research plays an important role in
