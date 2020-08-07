@@ -1,3 +1,7 @@
+# August 7 2020
+**QSB Storage Unit had unexpected reboots on 08/06/2020. CIRT team is working on
+identifying and resolving the issues - please see this space for updates.****
+
 # June 3 2020 
 ## do_IRQ messages on MERCED Cluster
 Hope you're doing well and are keeping safe.
