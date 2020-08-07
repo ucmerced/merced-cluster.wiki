@@ -1,4 +1,20 @@
 # August 7 2020
+## Catastrophic Crash and Data Loss on QSB Storage
+
+It appears to us that the QSB Storage Unit (/qsb) had fatal crashes (possibly hardware crashes) yesterday.
+These events led to unfortunate irretrievable data loss from the storage unit. 
+As you have known, CIRT team did not have the infrastructure capacity to do data backups from QSB Storage. 
+However, as a part of our routine maintenance, we backed up a copy of data on QSB Storage from around March 18th.
+
+At this time,
+(1) CIRT team is actively working on restoring the backup data from March and making qsbstorage accessible to users while diagnosing the root cause for the crash.
+(2) CIRT team is beginning to start discussions with the storage unit vendors on warranty issues and finding replacement parts as needed.
+
+We apologize for the inconvenience.
+
+***
+
+# August 7 2020
 **QSB Storage Unit had unexpected reboots on 08/06/2020. CIRT team is working on
 identifying and resolving the issues - please see this space for updates.****
 
