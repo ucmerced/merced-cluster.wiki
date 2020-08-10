@@ -1,7 +1,14 @@
-# August 7 2020
-## Catastrophic Crash and Data Loss on QSB Storage
+# August 10 2020
+### Fixed MERCED login access via `mrcdlogin` node
 
-It appears to us that the QSB Storage Unit (/qsb) had fatal crashes (possibly hardware crashes) yesterday.
+All users çan now access MERCED via the login node `mrcdlogin`. The issue of hanging while attempting to log in is resolved. Users are also able to resume activity on MERCED's `JupyterHub`.
+
+***
+
+# August 7 2020
+### Catastrophic Crash and Data Loss on QSB Storage
+
+It appears to us that the QSB Storage Unit (`/qsb`) had fatal crashes (possibly hardware crashes) yesterday.
 These events led to unfortunate irretrievable data loss from the storage unit. 
 As you have known, CIRT team did not have the infrastructure capacity to do data backups from QSB Storage. 
 However, as a part of our routine maintenance, we backed up a copy of data on QSB Storage from around March 18th.
