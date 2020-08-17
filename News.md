@@ -1,11 +1,29 @@
-# UPCOMIMG MAINTENANCE FOR MERCED CLUSTER FROM 24th August 2020.
+# UPCOMIMG MAINTENANCE FOR MERCED CLUSTER FROM 22nd August 2020 - 30th August 2020.
 
-TASKS IN THE MAINTENANCE CYCLE :
-- Updating User Quotas on MERCED
-- Updating Slurm on MERCED in an attempt to fix node failures
-******** JOBS ON MERCED WILL BE INTERRUPTED DURING THIS MAINTENANCE CYCLE **************
-We advise you to build in checkpoints for any work running during this period
+MERCED cluster will be in MAINTENANCE mode from 6 am 22nd August to 10 pm 30th August. 
 
+After the maintenance, we should have:
+
+(a) Updated Slurm scheduler on the cluster 
+(b) Implemented user quotas on the cluster
+
+What does this mean for MERCED cluster users (you)?
+
+(1) Jobs that cannot be completed before August 22nd will be placed in PD(pending) state by the scheduler with "Required node not available (down, drained or reserved)" message (or) squeue output shows "ReqNodeNotAvail, UnavailableNodes:mrcd[03,14]" 
+
+(2) All jobs that are running/pending state by August 22nd at 6 am will be lost.
+
+(3) MERCED cluster is NOT accessible during the maintenance window. Users must plan to manage their data/jobs accordingly.
+
+Communications to and from Research Computing group to MERCED Cluster users during maintenance window:
+
+(i) Users should watch for email updates from Research IT staff (Sarvani Chadalapaka) and/or Interim Directors for Research Computing Prof. Sindi, Prof. Hratchian to this distribution group.
+
+(ii) Understandably, Research IT staff might not be available during the maintenance window for ad-hoc/1:1 meetings.
+
+(iii) Once MERCED cluster is back up and operational, we will email an all-clear on this distribution group and share communications via UC Merced OIT's Official Twitter.
+
+For any questions or concerns re. maintenance, you might reach out to schadalapaka@ucmerced.edu 
 
 ***
 
