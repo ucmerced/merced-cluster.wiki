@@ -1,3 +1,14 @@
+# UPCOMIMG MAINTENANCE FOR MERCED CLUSTER FROM 24th August 2020.
+
+TASKS IN THE MAINTENANCE CYCLE :
+- Updating User Quotas on MERCED
+- Updating Slurm on MERCED in an attempt to fix node failures
+******** JOBS ON MERCED WILL BE INTERRUPTED DURING THIS MAINTENANCE CYCLE **************
+We advise you to build in checkpoints for any work running during this period
+
+
+***
+
 # August 10 2020
 ### Fixed MERCED login access via `mrcdlogin` node
 
