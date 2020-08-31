@@ -1,3 +1,18 @@
+# EXTENDING MERCED CLUSTER MAINTENANCE TO SEP 8th 2020
+Dear Research Computing Users -
+
+As you are likely aware, the CIRT team has been making significant upgrades to MERCED including to updating the scheduling software and implementing individual disk space quotas.
+At this point, significant upgrades have been made including implementing quota system on the storage units and better tracking of data usage accountability.
+Unfortunately, data transfers have taken longer than anticipated, and we are extending the maintenance window through the end of this week.
+Our current estimate is that the MERCED cluster will be operational next Tuesday (September 8). We will keep you posted should conditions change.
+Finally, even as we work to close this maintenance window, we are reviewing our team's standard operating procedures to ensure greater accuracy in future estimates of maintenance windows.
+
+Apologies for the inconvenience.
+We appreciate your patience.
+
+***
+
+
 # UPCOMIMG MAINTENANCE FOR MERCED CLUSTER FROM 22nd August 2020 - 30th August 2020.
 
 MERCED cluster will be in MAINTENANCE mode from 6 am 22nd August to 10 pm 30th August. 
