@@ -1,3 +1,11 @@
+# EXTENDING MERCED CLUSTER MAINTENANCE TO SEP 10th 2020
+
+Dear Research Computing Users,
+MERCED cluster will be back online and available to researchers by  09/10/2020.
+CIRT team is in the last leg of the upgrades - expanding capacity, implementing user quotas, final testing before we make MERCED cluster accessible to researchers.
+We appreciate your patience.
+***
+
 # EXTENDING MERCED CLUSTER MAINTENANCE TO SEP 8th 2020
 Dear Research Computing Users -
 
