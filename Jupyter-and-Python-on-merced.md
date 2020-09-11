@@ -1,7 +1,7 @@
 Jupyter is available on the Merced head node. 
 
-1) Ask Reaseach IT for an account on the merced cluster
-2) you  can now head to `https://merced.ucmerced.edu/jupyter/` and login with your cluster credentials. 
+1) Ask Research IT for an account on the merced cluster
+2) you can now head to `https://merced.ucmerced.edu/jupyter/` and login with your cluster credentials. 
 3) Optionally Create a custom environment to use Python, or use other jupyter available kernels: 
 
 ```
