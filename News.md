@@ -1,44 +1,43 @@
-# MERCED CLUSTER OPERATIONAL
-What's new on MERCED cluster?
-We have increased capacity added new nodes on the fast.q on the cluster 
-We have updated Slurm to 20.02 version which means efficient resource management -> job submission process should be the same as before
+**What's new on MERCED cluster?**
+* Increased capacity added new nodes on the fast.q on the cluster 
+* Updated Slurm to 20.02 version which means efficient resource management -> job submission process should be the same as before
 Your user quotas on
-/home = 20G
-/data + /scratch = 768G
-/qsb (if your group has access to this storage unit) = 256G
+* /home = 20G
+* /data + /scratch = 768G
+* /qsb (if your group has access to this storage unit) = 256G
 
-On login, you should see your quota for HOME path.
-IF you are over your quota limit, you will see an asterisk on login as shown -
-==============================================================================
-Disk quotas for user schadalapaka (uid 662):
-     Filesystem    used   quota   limit   grace   files   quota   limit   grace
-          /home  64950M* 20480M  20480M   5days    502k       0       0
-==============================================================================
-IF you're over quota and are unable to read/write to the HOME space, please attend one of the special HPC walk-in hours next week next week Mon - Wed (Sep 14th - 16th from 1:30 pm - 3 pm.Zoom co-ordinates on MERCED cluster login page)for CIRT team to assist you with data management process.
+### On login, you should see your quota for HOME path.
+### IF you are over your quota limit, you will see an asterisk on login as shown -
+`==============================================================================`
+`Disk quotas for user schadalapaka (uid 662):`
+     `Filesystem    used   quota   limit   grace   files   quota   limit   grace`
+          `/home  64950M* 20480M  20480M   5days    502k       0       0`
+`==============================================================================`
+IF you're over quota and are unable to read/write to the HOME space, please attend one of the special HPC walk-in hours next week (Mon - Wed (Sep 14th - 16th) from 1:30 pm - 3 pm.Zoom co-ordinates on MERCED cluster login page) for CIRT team to assist you with data management process.
 
 You should see 3 symlinks in your HOME path at this point
 
-/data (this is the new data path)
+**/data (this is the new data path)**
 On your HOME space, if you run  ls -al | grep data you should see
  [schadalapaka@mrcdlogin ~]$ ls -al | grep data
 lrwxrwxrwx   1 schadalapaka ucm_schadalapaka         18 Apr 10  2017 data -> /data/schadalapaka
-This data path is designed for non-primary research data. For example: genome datasets downloaded from NIH can reside here.
+**This data path is designed for non-primary research data. For example: genome datasets downloaded from NIH can reside here.**
 
-2.  /scratch (this is the new scratch path)
+2.  **/scratch (this is the new scratch path)**
 On your HOME space if you run ls -al | grep scratch you should see
 [schadalapaka@mrcdlogin ~]$ ls -al | grep scratch
 lrwxrwxrwx   1 schadalapaka ucm_schadalapaka         21 Apr 10  2017 scratch -> /scratch/schadalapaka
-THIS is where your intermediate test results with a life-span of 4 weeks can stay.
-Scratch path is deleted every 4 weeks, so please be sure to not leave any data that's of long-term importance to you.
+**THIS is where your intermediate test results with a life-span of 4 weeks can stay.**
+**Scratch path is deleted every 4 weeks, so please be sure to not leave any data that's of long-term importance to you.**
 
-3. /olddata (this is the old data path)
-This path will remain in your HOME path for about a week - This path should have all your files and folders from /data.
-You can compare data from this path in your /data path to verify if all the needed data is copied into the new /data path.
+3. **/olddata (this is the old data path)**
+**This path will remain in your HOME path for about a week - This path should have all your files and folders from /data.**
+**You can compare data from this path in your /data path to verify if all the needed data is copied into the new /data path.**
 
 4. /qsb
 If you have access to qsb storage, you should see this in your HOME path.
 
-
+Please let us know if you have any questions/concerns.
 
 ***
 
