@@ -4,8 +4,8 @@ On your HOME space, if you run `ls -al | grep data` you should see
 ```shell
 `[schadalapaka@mrcdlogin ~]$ ls -al | grep data `
 `lrwxrwxrwx 1 schadalapaka ucm_schadalapaka 18 Apr 10 2017 data -> /data/schadalapaka` 
-**This data path is designed for non-primary research data. For example: genome datasets downloaded from NIH can reside here.**
 ```
+**This data path is designed for non-primary research data. For example: genome datasets downloaded from NIH can reside here.**
 
 **/scratch (this is the new scratch path) **
 On your HOME space if you run `ls -al | grep scratch` you should see 
