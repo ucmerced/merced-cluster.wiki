@@ -16,7 +16,7 @@ On your HOME space if you run `ls -al | grep scratch` you should see
 
 **THIS is where your intermediate test results with a life-span of 4 weeks can stay. Scratch path is deleted every 4 weeks, so please be sure to not leave any data that's of long-term importance to you.**
 
-**/olddata (this is the old data path) **
+**/olddata (this is the old data path)**
 **This path will remain in your HOME path till the end of September (September 30th) - This path should have all your files and folders from /data. You can compare data from this path in your /data path to verify if all the needed data is copied into the new /data path.**
 
 **/qsb** If you have access to qsb storage, you should see this in your HOME path.
