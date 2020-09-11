@@ -8,11 +8,14 @@ Your user quotas on
 
 ### On login, you should see your quota for HOME path.
 ### IF you are over your quota limit, you will see an asterisk on login as shown -
-`==============================================================================`
+```shell
+==============================================================================$`
 `Disk quotas for user schadalapaka (uid 662):`
      `Filesystem    used   quota   limit   grace   files   quota   limit   grace`
           `/home  64950M* 20480M  20480M   5days    502k       0       0`
-`==============================================================================`
+`==============================================================================$`
+```
+
 IF you're over quota and are unable to read/write to the HOME space, please attend one of the special HPC walk-in hours next week (Mon - Wed (Sep 14th - 16th) from 1:30 pm - 3 pm.Zoom co-ordinates on MERCED cluster login page) for CIRT team to assist you with data management process.
 
 You should see 3 symlinks in your HOME path at this point
