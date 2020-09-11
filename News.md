@@ -34,7 +34,7 @@ lrwxrwxrwx   1 schadalapaka ucm_schadalapaka         21 Apr 10  2017 scratch -> 
 **Scratch path is deleted every 4 weeks, so please be sure to not leave any data that's of long-term importance to you.**
 
 3. **/olddata (this is the old data path)**
-**This path will remain in your HOME path for about a week - This path should have all your files and folders from /data.**
+**This path will remain in your HOME path till the end of September (September 30th) - This path should have all your files and folders from /data.**
 **You can compare data from this path in your /data path to verify if all the needed data is copied into the new /data path.**
 
 4. /qsb
