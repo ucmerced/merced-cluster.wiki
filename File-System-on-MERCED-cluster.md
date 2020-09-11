@@ -1,13 +1,28 @@
-Users on MERCED have three places to store files: `home`, `scratch`, and `data`.
+# QUOTA UPDATES AND CHANGES
+**/data (this is the new data path)** 
+On your HOME space, if you run `ls -al | grep data` you should see 
+```shell
+`[schadalapaka@mrcdlogin ~]$ ls -al | grep data `
+`lrwxrwxrwx 1 schadalapaka ucm_schadalapaka 18 Apr 10 2017 data -> /data/schadalapaka` 
+**This data path is designed for non-primary research data. For example: genome datasets downloaded from NIH can reside here.**
+```
 
-The `scratch` and `data` directories are mirrored in your home directory via
-symbolic links. Individual users have **20 GB** quota on user `home` spaces with a
-total storage quota of **200 GB** for each research group.
+**/scratch (this is the new scratch path) **
+On your HOME space if you run `ls -al | grep scratch` you should see 
+```shell
+`[schadalapaka@mrcdlogin ~]$ ls -al | grep scratch `
+`lrwxrwxrwx 1 schadalapaka ucm_schadalapaka 21 Apr 10 2017 scratch -> /scratch/schadalapaka` 
+```
 
-It is best to keep larger files in `data` and `scratch` (e.g. the actual
-directories in which you run jobs and create outputs), and source code,
-executables, and other things you want backed up in `home`. If you would care if
-it got deleted, make another backup on your local storage.
+**THIS is where your intermediate test results with a life-span of 4 weeks can stay. Scratch path is deleted every 4 weeks, so please be sure to not leave any data that's of long-term importance to you.**
+
+**/olddata (this is the old data path) **
+**This path will remain in your HOME path till the end of September (September 30th) - This path should have all your files and folders from /data. You can compare data from this path in your /data path to verify if all the needed data is copied into the new /data path.**
+
+**/qsb** If you have access to qsb storage, you should see this in your HOME path.
+
+
+***
 
 Do not write files directly to `/tmp` on the head node (e.g. in data analysis
 after a run), as this may fill up disk space on the head node and cause trouble
