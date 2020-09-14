@@ -60,6 +60,8 @@ matlab -nodisplay -nodesktop -nosplash -r "license('test', 'optimization_toolbox
 
 # example 3
 matlab -nodisplay -nodesktop -nosplash -logfile /path/to/test_matlab.log < test_matlab.m
+
+#For running parallel MATLAB (Please make sure that your software supports parallelization before using Parallel Matlab)
 matlab -nosplash -nodisplay -dmlworker -logfile /path/to/test_matlab.log < test_matlab.m
 ```
 
