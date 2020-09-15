@@ -419,9 +419,8 @@ _Typical use of the queue system begins by writing a submission script that will
 #SBATCH --mail-user=UCMercedNetID@ucmerced.edu  
 #SBATCH --mail-type=ALL  
 #SBATCH --nodes=1  
-#SBATCH --ntasks=20  
-#SBATCH -A
-#SBATCH -p std.q  
+#SBATCH --ntasks=20
+#SBATCH --partition std.q  
 #SBATCH --mem=96G  
 #SBATCH --time=0-00:15:00 # 15 minutes  
 #SBATCH --output=test1.qlog  
