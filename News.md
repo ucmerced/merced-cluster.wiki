@@ -1,3 +1,11 @@
+#*** CLUSTERSTORAGE CRASHED EARLIER TODAY (09/17/2020) ***
+
+*** CIRT TEAM IS ACTIVELY WORKING ON RESOLVING THIS ISSUE ***
+*** USERS WILL NOT BE ABLE TO ACCESS /data AND /scratch BECAUSE OF THE CRASH ***
+*** PLEASE MONITOR THIS SPACE AND GITHUB WIKI NEWS PAGE (https://github.com/ucmerced/merced-cluster/wiki/News)FOR UPDATES ***
+
+***
+
 **What's new on MERCED cluster?**
 * Increased capacity added new nodes on the fast.q on the cluster 
 * Updated Slurm to 20.02 version which means efficient resource management -> job submission process should be the same as before
