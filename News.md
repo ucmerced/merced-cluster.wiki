@@ -1,3 +1,9 @@
+# Clusterstorage is back online (09/21/2020)
+/data and /scratch partitions should be available for jobs.
+CIRT team is investigating the root cause and working with vendors to diagnose the issue
+
+***
+
 #*** CLUSTERSTORAGE CRASHED EARLIER TODAY (09/21/2020) ***
 
 *** CIRT TEAM IS ACTIVELY WORKING ON RESOLVING THIS ISSUE *** 
