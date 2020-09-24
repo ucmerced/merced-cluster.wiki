@@ -1,3 +1,9 @@
+# CLUSTERSTORAGE CRASHED AGAIN (09/24/2020)
+
+OIT has confirmed that the clusterstorage connected to MERCED cluster is unstable causing /data and /scratch partitions to be unavailable. We are working on a workaround. In the meantime, you can monitor MERCED cluster updates here and on MERCED login page.
+
+***
+
 # Clusterstorage is back online (09/21/2020)
 /data and /scratch partitions should be available for jobs.
 CIRT Team is closely monitoring the status of clusterstorage
