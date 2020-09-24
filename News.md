@@ -1,4 +1,10 @@
-# CLUSTERSTORAGE CRASHED AGAIN (09/24/2020)
+#CLUSTER STORAGE UPDATE (09/24/2020)
+
+ALTHOUGH /data AND /scratch ARE NOT USER ACCESSIBLE, RESEARCH DATA IN THE FOLDERS IS SAFE. NO RESEARCH DATA IS LOST
+USERS SHOULD BE ABLE TO USE /home PARTITION FOR THEIR SIMULATIONS WHILE CIRT TEAM FINDS A WORKAROUND/FIX
+PLEASE MONITOR THIS SPACE AND MERCED GITHUB NEWS PAGE(https://github.com/ucmerced/merced-cluster/wiki/News) FOR UPDATES 
+
+***
 
 OIT has confirmed that the clusterstorage connected to MERCED cluster is unstable causing /data and /scratch partitions to be unavailable. We are working on a workaround. In the meantime, you can monitor MERCED cluster updates here and on MERCED login page.
 
