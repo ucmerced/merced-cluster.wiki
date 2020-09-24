@@ -1,3 +1,11 @@
+# Clusterstorage is back online (09/21/2020)
+/data and /scratch partitions should be available for jobs.
+CIRT Team is closely monitoring the status of clusterstorage
+PLEASE MONITOR THIS SPACE AND MERCED LOGIN PAGE FOR UPDATES
+Users are encouraged to report any errors [here](https://ucmerced.service-now.com/hub/com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=4720dfe64f97ca002f3bd49f0310c726&sysparm_link_parent=f509c4474fde02006137d0af0310c7b8&sysparm_catalog=e0d08b13c3330100c8b837659bba8fb4&sysparm_catalog_view=catalog_Service_Catalog) in accessing /data and /scratch partitions.
+
+***
+
 # *** CLUSTERSTORAGE CRASHED EARLIER TODAY (09/23/2020) ***
 *** CIRT TEAM IS ACTIVELY WORKING ON RESOLVING THIS ISSUE ***
 *** USERS WILL NOT BE ABLE TO ACCESS /data AND /scratch BECAUSE OF THE CRASH *** *** PLEASE MONITOR THIS SPACE AND MERCED LOGIN PAGE FOR UPDATES ***
