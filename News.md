@@ -1,3 +1,18 @@
+# MERCED data update (9/28/2020)
+Dear MERCED Users,
+
+We write to provide you with the latest update on the status of the data and scratch space disk array, clusterstorage.
+
+As mentioned on Friday, the CIRT team initiated a thorough diagnostic test system. These tests have completed without error, suggesting the hardware and/or software fixes we carried out last week may have worked.
+
+We have begun beta testing of clusterstorage with a set of user groups.
+
+Again, we emphasize that the physical disks in the clusterStorage remain unaffected and data kept in the data and scratch spaces remain intact.
+
+We will provide another update tomorrow evening.
+
+***
+
 #CLUSTER STORAGE UPDATE (09/24/2020)
 
 ALTHOUGH /data AND /scratch ARE NOT USER ACCESSIBLE, RESEARCH DATA IN THE FOLDERS IS SAFE. NO RESEARCH DATA IS LOST
