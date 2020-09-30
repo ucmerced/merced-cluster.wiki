@@ -1,3 +1,16 @@
+# MERCED data update (9/29/2020)
+Dear MERCED Users,
+
+We write to provide you with the latest update on the status of the data and scratch space disk array, clusterstorage.
+
+As mentioned in our last message, the CIRT team initiated stress testing of clusterstorage with a set of user groups yesterday. Unfortunately, the load of these tests led to a system failure. The CIRT continues to work with our vendor to diagnose and correct this hardware problem.
+
+In the meantime, please note that MERCED is operational and users may use their /home space to carry out calculations.
+
+We appreciate your patience and will provide another update tomorrow evening.
+
+***
+
 # MERCED data update (9/28/2020)
 Dear MERCED Users,
 
