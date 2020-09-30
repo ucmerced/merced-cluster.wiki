@@ -1,6 +1,11 @@
+# MERCED LOGIN NODE REBOOTED. (09/30/2020)
+MERCED login node back online (11:15 am PT).
+
+***
+
 # MERCED LOGIN NODE REBOOTING. NO LOSS OF JOBS/DATA (09/30/2020)
 
-MERCED login node is being rebooted in 15 minutes. Please save your work and exit the terminal. MERCED cluster will function normally. Your submitted jobs and data will NOT be lost in the meantime. MERCED login node should be back in a couple of minutes. Apologies for the temporary interruption.
+MERCED login node is being rebooted in 15 minutes (current time 10:53 am PT). Please save your work and exit the terminal. MERCED cluster will function normally. Your submitted jobs and data will NOT be lost in the meantime. MERCED login node should be back in a couple of minutes. Apologies for the temporary interruption.
 
 ***
 
