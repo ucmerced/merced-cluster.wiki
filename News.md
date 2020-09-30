@@ -1,3 +1,9 @@
+# MERCED LOGIN NODE REBOOTING. NO LOSS OF JOBS/DATA (09/30/2020)
+
+MERCED login node is being rebooted in 15 minutes. Please save your work and exit the terminal. MERCED cluster will function normally. Your submitted jobs and data will NOT be lost in the meantime. MERCED login node should be back in a couple of minutes. Apologies for the temporary interruption.
+
+***
+
 # MERCED data update (9/29/2020)
 Dear MERCED Users,
 
