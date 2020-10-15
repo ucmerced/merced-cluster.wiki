@@ -24,6 +24,6 @@ Among others, Sarvani Chadalapaka (HPC Manager) will be available to meet with a
 
 **WHERE**  <br />Zoom coordinates: On MERCED cluster login page <br />
 **WHEN**  <br />
-Every Monday and Thursday from 2 pm to 3 pm  <br />
+Every Friday from 10:30 am to 12 noon  <br />
 **Contact Info**  <br />
 schadalapaka@ucmerced.edu  <br />
