@@ -19,6 +19,7 @@ mercedhead.ucmerced.edu
 mrcdlogin.ucmerced.edu
 
 Method 1: Submit via a SLURM job script
+
 The  SLURM job submission command is:
 
 $ sbatch <script name>
@@ -34,8 +35,8 @@ The job script is a Bash script of user's application and includes a list of SLU
 # executable 
 sleep 5m
 
-
 Method 2: Submit via command-line options
+
 If you have an existing script, written in any language, that you wish to submit to MERCED then you can do so by providing SLURM directives as command-line arguments. For example, if you have a script "example.py" that takes a single argument "-f <filepath>", you can submit it using "sbatch" as follows:
 
 sbatch -p fast.q -t 03:00 -o job01.out -e job01.err example.py -f file.txt
