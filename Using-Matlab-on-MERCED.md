@@ -25,7 +25,7 @@ To exit an interactive Matlab session, enter `quit` or its equivalent `exit`, wh
 
 
 ## Running Matlab as jobs
-Users can also run theit Matlab script as a job on MERCED. Here is the SLURM submission file template for running various Matlab commands as jobs.
+Users can also run their Matlab script as a job on MERCED. Here is the SLURM submission file template for running various Matlab commands as jobs.
 
 ```sh
 #! /bin/bash
