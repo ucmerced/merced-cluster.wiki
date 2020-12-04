@@ -15,29 +15,29 @@ Both options are described below.
 Which servers can you submit jobs from?
 Jobs can be submitted to SLURM from the following nodes:
 
-mercedhead.ucmerced.edu
-mrcdlogin.ucmerced.edu
+`mercedhead.ucmerced.edu`
+`mrcdlogin.ucmerced.edu`
 
 Method 1: Submit via a SLURM job script
 
 The  SLURM job submission command is:
 
-$ sbatch <script name>
+`$ sbatch <script name>`
 
 The job script is a Bash script of user's application and includes a list of SLURM directives, prefixed with `#SBATCH` as shown in this example:
 
-#!/bin/bash 
-#SBATCH --partition=fast.q 
+```#!/bin/bash
+#SBATCH --partition=fast.q
 #SBATCH -o %j.out 
 #SBATCH -e %j.err
 #SBATCH --time=5
-
 # executable 
 sleep 5m
+```
 
-Method 2: Submit via command-line options
+**Method 2: Submit via command-line options**
 
-If you have an existing script, written in any language, that you wish to submit to MERCED then you can do so by providing SLURM directives as command-line arguments. For example, if you have a script "example.py" that takes a single argument "-f <filepath>", you can submit it using "sbatch" as follows:
+If you have an existing script, written in any language, that you wish to submit to MERCED then you can do so by providing SLURM directives as command-line arguments. For example, if you have a script `"example.py"` that takes a single argument `"-f <filepath>"`, you can submit it using `"sbatch"` as follows:
 
-sbatch -p fast.q -t 03:00 -o job01.out -e job01.err example.py -f file.txt
+`sbatch -p fast.q -t 03:00 -o job01.out -e job01.err example.py -f file.txt`
 This approach allows you to submit jobs without writing additional job scripts to wrap your existing code.
