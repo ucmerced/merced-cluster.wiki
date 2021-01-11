@@ -63,7 +63,7 @@ When using LAMMPS18 and more recent, we recommend users anaconda and conda-forge
 <pre>#!/usr/bin/env bash
 
 #SBATCH --job-name=Sim-8
-#SBATCH --partition=std.q
+#SBATCH --partition=std-ib.q
 #SBATCH --mem=1G
 #SBATCH --export=ALL
 module load lammps/lammps16
@@ -74,7 +74,7 @@ srun --hint=nomultithread lmp_mpi &lt; Project.txt7 &gt; output_9_1.txt
 <pre>#!/usr/bin/env bash
 
 #SBATCH --job-name=Sim-8
-#SBATCH --partition=std.q
+#SBATCH --partition=std-ib.q
 #SBATCH --mem=1G
 #SBATCH --export=ALL
 #SBATCH --ntasks=24
@@ -87,7 +87,7 @@ mpirun -np 24 lmp_mpi -in Project.txt7 &gt; output_25_1.txt
 <pre>#!/usr/bin/env bash
 
 #SBATCH --job-name=Sim-8
-#SBATCH --partition=std.q
+#SBATCH --partition=std-ib.q
 #SBATCH --mem=1G
 #SBATCH --export=ALL
 
