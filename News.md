@@ -17,8 +17,11 @@ Access to
 **What’s new this maintenance?** 
 New quotas on MERCED cluster HOME space.
 
-**What do researchers need to do to prepare for newquotas?**
+**What do researchers need to do to prepare for new quotas?**
+
 See the flow chart “New Quotas”.
+
+![](https://github.com/ucmerced/merced-cluster/blob/master/github_images/Mar2_Flowchart.jpeg)
 
 There are several ways to transfer your files to the staging directory:
 e.g. 
