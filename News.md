@@ -1,5 +1,9 @@
-# Dear Campus Research Computing Community,
-Your Cyberinfrastructure and Research Technologies (CIRT) team wants you to be ready for the upcoming maintenance on the MERCED cluster in **3 Weeks**. Details follow –
+## MERCED Cluster maintenance 03/02/2021 - 03/04/2021
+Dear Campus Research Computing Community,
+
+Your Cyberinfrastructure and Research Technologies (CIRT) team wants you to be ready for the upcoming maintenance on the MERCED cluster in **3 Weeks**.
+Details follow –
+
 **When?**
 March 2, 2021 8 am – March 4, 2021 4 pm
 
