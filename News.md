@@ -1,3 +1,12 @@
+## MERCED CLUSTER UNEXPECTED REBOOT (03/25/2021)
+
+The MERCED cluster head node rebooted unexpectedly last night. Jobs submitted to the cluster might have been impacted because of this reboot. At this time Cluster is stable and jobs can be submitted. OIT CIRT team is investigating the root cause of this reboot and impact. We apologize for any inconvenience this has caused in your work.
+
+We encourage you monitor [Wiki News page](https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a [ticket](https://it.ucmerced.edu/content/research-general-requestconsultation) to the CIRT team here.
+
+-CIRT Team
+***
+
 ## MERCED Cluster maintenance 03/02/2021 - 03/04/2021
 Dear Campus Research Computing Community,
 
