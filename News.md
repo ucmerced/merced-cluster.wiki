@@ -1,3 +1,7 @@
+## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021)
+
+CIRT is investigating unexpected crashes on MERCED cluster. Users will not be able to submit jobs until the root cause is diagnosed and resolved. We apologize for any inconvenience. We encourage you monitor Wiki News page (https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation).
+
 ## MERCED CLUSTER UNEXPECTED REBOOT (03/25/2021)
 
 The MERCED cluster head node rebooted unexpectedly last night. Jobs submitted to the cluster might have been impacted because of this reboot. At this time Cluster is stable and jobs can be submitted. OIT CIRT team is investigating the root cause of this reboot and impact. We apologize for any inconvenience this has caused in your work.
