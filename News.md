@@ -1,3 +1,6 @@
+## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021): WORKAROUND
+CIRT is determining a workaround for the MERCED cluster users while we fully restore services on the head node. JupyterHub access is disabled during this time. We encourage you monitor Wiki News page for updates and if you experience any issues, open a ticket to the CIRT team here.
+
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021)
 
 CIRT is investigating unexpected crashes on MERCED cluster. Users will not be able to submit jobs until the root cause is diagnosed and resolved. We apologize for any inconvenience. We encourage you monitor Wiki News page (https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation).
