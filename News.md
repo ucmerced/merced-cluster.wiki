@@ -1,5 +1,10 @@
+## UNEXPECTED CRASHES ON MERCED CLUSTER (03/26/2021): FIX
+
+The MERCED cluster is back online. JupyterHub is accessible and users can submit jobs again. We apologize for the disruption and will continue to closely monitor the MERCED cluster this weekend.
+If you experience any issues, we encourage you to open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation). 
+
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021): WORKAROUND
-CIRT is determining a workaround for the MERCED cluster users while we fully restore services on the head node. JupyterHub access is disabled during this time. We encourage you monitor Wiki News page for updates and if you experience any issues, open a ticket to the CIRT team here.
+CIRT is determining a workaround for the MERCED cluster users while we fully restore services on the head node. JupyterHub access is disabled during this time. We encourage you monitor Wiki News page for updates and if you experience any issues, open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation).
 
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021)
 
