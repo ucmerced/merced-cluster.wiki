@@ -5,9 +5,9 @@ For requests such as
 
 The MERCED Cluster is a resource available to students and faculty who have a need for a parallel computing environment. Other systems are specific to their faculty-owners, but are  managed by Research Computing. Account requests and approvals are required to access these systems.
 
-[**Research IT consultation**](https://it.ucmerced.edu/content/research-it-consultation)
+[**Research General Request/Consultation**](https://it.ucmerced.edu/content/research-general-requestconsultation)
 
-OIT provides Research IT assessments for individuals and research groups who wish to deploy research computing and advanced cyberinfrastructure techniques (e.g. high-performance computing, visualization, advanced networking and data collaboration, and advanced technology-enhaned workflow development).
+OIT provides general request services or for assessments for individuals and research groups who wish to deploy research computing and advanced cyberinfrastructure techniques (e.g. high-performance computing, visualization, advanced networking and data collaboration, and advanced technology-enhaned workflow development).
 
 [**Research Software installation on clusters**](https://it.ucmerced.edu/content/research-software-installation-server-and-cluster)
 
