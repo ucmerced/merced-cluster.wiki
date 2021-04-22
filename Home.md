@@ -25,4 +25,5 @@ For further assistance, please see [Getting Help Section](https://github.com/ucm
 * [Sarvani Chadalapaka](https://github.com/schadalapaka)
 * [Akshay Paropkari](https://github.com/akshayparopkari)
 * [Graham Goodwin](https://github.com/ggoodwin92)
+* David Ardell
 * You could be next...
