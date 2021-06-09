@@ -28,10 +28,10 @@ Here is an example job script with line numbers
 
 ```
 1 #!/bin/bash -l
-2 #SBATCH --partion std.q
+2 #SBATCH --partition std.q
 3 #SBATCH --nodes=1
 5 #SBATCH --ntasks=1
-4 #SBATCH --cpu-per-tasks=1
+4 #SBATCH --cpus-per-task=1
 6 #SBATCH --time=10:00
 7 module load anaconda3
 8 source activate my-R
