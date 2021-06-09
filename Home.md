@@ -2,7 +2,7 @@
 
 https://github.com/ucmerced/merced-cluster/wiki/News
 
-# Welcome to the MERCED-Cluster wiki!
+# Welcome to the MERCED-Cluster Wiki!
 
 Feel free to edit these pages, all previous version are kept forever so if
 anything goes wrong we can always fix pages relatively easily. You can also
