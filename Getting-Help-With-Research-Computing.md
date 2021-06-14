@@ -26,4 +26,4 @@ Among others, Sarvani Chadalapaka (HPC Manager) will be available to meet with a
 **WHEN**  <br />
 Every Friday from 10:30 am to 12 noon  <br />
 **Contact Info**  <br />
-schadalapaka@ucmerced.edu  <br />
+cirt@ucmerced.edu  <br />
