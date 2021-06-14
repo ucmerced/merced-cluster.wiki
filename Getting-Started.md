@@ -26,10 +26,9 @@ forms of dissemination relying on results obtained from time on MERCED. An
 example acknowledgement section is: 
 
 ```
-This research [Part of this research] was conducted using [MERCED cluster 
-(NSF- MRI, #1429783) / Pinnacles (NSF MRI, # 2019144) / Science DMZ (NSF-
-CC* #1659210)]at the Cyberinfrastructure and Research Technologies (CIRT) 
-at University of California, Merced.
+This research [Part of this research] was conducted using [MERCED cluster (NSF- MRI, #1429783) 
+/ Pinnacles (NSF MRI, # 2019144) / Science DMZ (NSF- CC* #1659210)] at the 
+Cyberinfrastructure and Research Technologies (CIRT) at University of California, Merced.
 ```
 
 From time to time the Committee on Research Computing (CoRC) may request a
