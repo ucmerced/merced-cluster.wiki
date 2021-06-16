@@ -1,0 +1,124 @@
+### How do I obtain an account on MERCED cluster?
+
+You can request a new user account on MERCED cluster [here](https://it.ucmerced.edu/content/new-user-account-merced-cluster-and-other-research-computing-systems). All user accounts on MERCED cluster are associated with that of a faculty PI. The faculty PI should approve that the export control attestation form on file is up-to-date and/or complete a new export control attestation form.
+
+### How do I install software on a CIRT Managed cluster?
+* If the software package or version you need is not available in the list of provided software, you may compile and install it yourself. The recommended location for user-installed software is the <code>$HOME</code> path. 
+* If the software installation requires root (sudo) access and/or if you need further assistance installing the software, you can request service [here](https://it.ucmerced.edu/content/research-software-installation-server-and-cluster).
+
+### How do I change password on research cluster?
+* You can request for changing your password on MERCED/any CIRT managed research cluster by submitting a general research request [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+* Please provide the name (and/or IP address) of the cluster on which you need your password updated.
+
+### Error Logging into research cluster/ error <code>ssh</code>ing into cluster
+* When accessing the research clusters from an off-campus location, please ensure you are logged into [UC Merced VPN](http://https//it.ucmerced.edu/VPN-Installation-Guides) to access your research cluster. VPN allows faculty, students and staff to connect to research computing resources from home or other off campus networks.
+
+* If you still run into errors logging into the cluster, please submit a general research request [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+
+### My cluster jobs failed with errors, what do I do?
+Cluster jobs can fail for a variety of reasons. But preliminary diagnoses should include ensuring that the...
+* job is not exceeding the wall-clock time specified in the job submission script / queue wall-clock limit
+
+<table>
+
+<tbody>
+
+<tr>
+
+<td >Queue</td>
+
+<td >Max Wall Time
+
+</td>
+
+<td >Max Cores
+
+</td>
+
+<td >Description</td>
+
+</tr>
+
+<tr>
+
+<td >std.q</td>
+
+<td >24 hrs.</td>
+
+<td >800</td>
+
+<td >This queue is a general use queue.</td>
+
+</tr>
+
+<tr>
+
+<td >fast.q</td>
+
+<td >4 hrs.</td>
+
+<td >300</td>
+
+<td >This queue is a queue for fast jobs.</td>
+
+</tr>
+
+<tr>
+
+<td >long.q</td>
+
+<td >14 days</td>
+
+<td >200</td>
+
+<td >This queue is a queue for long-running jobs.</td>
+
+</tr>
+
+<tr>
+
+<td >gpu.q</td>
+
+<td >14 days</td>
+
+<td >unlimited</td>
+
+<td >This queue is used to request nodes with available
+
+GPU cards. Some care is required to ensure resource requirements are properly communicated with the scheduler when queueing jobs in the GPU queue. To use this queue, users must first request access from MERCED system administrators via email sent to [helpdesk@ucmerced.edu.](mailto:helpdesk@ucmerced.edu)
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+* job is requesting for the right memory and CPU resources on the cluster
+* job is finding the right executable on the compute node
+* job has the right environment variables set on the compute nodes. You can ensure that using the command: <code>#SBATCH --export=ALL </code>
+
+If your jobs are still failing, then please attend the HPC office hours (**Zoom link**: On MERCED cluster login page; **Time**: Every Friday from 10:30 am to 12 noon PST)  and/or submit a general research request [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+
+### My jobs are running unusually slow...
+
+* Jobs could run slower than usual for a variety of reasons. But preliminary diagnoses should include ensuring that the  job is requesting for enough memory and CPU resources on the cluster
+* If your jobs are still slow, then please attend the HPC office hours (**Zoom link**: On MERCED cluster login page; **Time**: Every Friday from 10:30 am to 12 noon PST)  and/or submit a general research request [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+
+### My job is not running how I intended it to. How do I cancel the job?
+
+Use <code> scancel < JobID></code> where <code>< JobID></code> is the job allocation number.
+
+### How do I schedule a consultation?
+
+We are happy to help you with any questions/computational needs for you and your research group. You are welcome to attend one of our HPC office hours (**Zoom link**: On MERCED cluster login page; **Time**: Every Friday from 10:30 am to 12 noon PST)  and/or submit a general research request [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+
+### How do I move Big Data?
+* A number of methods allow transferring data in/out of MERCED Cluster. For most cases, we recommend using [SSH-based file transfer commands](https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server), such as <code>scp</code>, <code>sftp</code>, or <code>rsync</code>. They will provide the best performance for data transfers from and to campus.
+* Most casual data transfers could be done through the MERCED login node, by pointing your transfer tool to merced.ucmerced.edu.However, for transferring large amounts of data, FIONAs with dedicated bandwidths can be used for scheduled, unattended data transfers. If you are looking to complete a Big Data transfer, please submit a general research request [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+
+
+
+
+
