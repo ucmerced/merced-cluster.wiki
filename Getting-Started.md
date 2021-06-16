@@ -184,7 +184,7 @@ below in the section on Running Jobs & Queue Details.
 
 <tr>
 
-<td >module avail</td>
+<td > <code>module avail</code></td>
 
 <td >This command lists all available modules.</td>
 
@@ -192,11 +192,9 @@ below in the section on Running Jobs & Queue Details.
 
 <tr>
 
-<td >module load &lt;mod_name&gt; </td>
+<td ><code>module load &lt;mod_name&gt;</code> </td>
 
-<td >This command loads the environment corresponding
-
-to &lt;mod_name&gt;.
+<td >This command loads the environment corresponding to <code> &lt;mod_name&gt;</code>.
 
 </td>
 
@@ -204,23 +202,10 @@ to &lt;mod_name&gt;.
 
 <tr>
 
-<td >module list</td>
+<td ><code>module list</code></td>
 
-<td >This command provides a list of all modules currently
-
-loaded into the user environment.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td >module unload &lt;mod_name&gt;</td>
-
-<td >This       command        unloads       the environment
-
-corresponding to &lt;mod_name&gt;.
+<td >This command provides a list of all modules currently loaded into the 
+user environment.
 
 </td>
 
@@ -228,11 +213,21 @@ corresponding to &lt;mod_name&gt;.
 
 <tr>
 
-<td >module swap &lt;mod_1&gt; &lt;mod_2&gt;</td>
+<td ><code>module unload &lt;mod_name&gt;</code></td>
 
-<td >This       command        unloads       the environment
+<td >This command unloads  the environment corresponding to 
+<code>&lt;mod_name&gt;</code>.
 
-corresponding       to     &lt;mod_1&gt;      and      loads that corresponding to &lt;mod_2&gt;.
+</td>
+
+</tr>
+
+<tr>
+
+<td ><code>module swap &lt;mod_1&gt; &lt;mod_2&gt;</code></td>
+
+<td >This command unloads the environment corresponding to <code>&lt;mod_1&gt;</code> and loads that 
+corresponding to <code>&lt;mod_2&gt;</code>.
 
 </td>
 
@@ -396,7 +391,7 @@ The command sbatch, which is shown below, is used to submit jobs to the queue. A
 
 <tr>
 
-<td >squeue</td>
+<td ><code>squeue</code></td>
 
 <td > 
 
@@ -408,7 +403,7 @@ reports the state of jobs or job steps.
 
 <tr>
 
-<td >sinfo</td>
+<td ><code>sinfo</code></td>
 
 <td >reports the state of partitions and nodes managed by Slurm</td>
 
@@ -416,7 +411,7 @@ reports the state of jobs or job steps.
 
 <tr>
 
-<td >scancel</td>
+<td ><code>scancel</code></td>
 
 <td >used to cancel a pending or running job or job step. It can also be used to send an arbitrary signal to all processes associated with a running job or job step.</td>
 
@@ -424,7 +419,7 @@ reports the state of jobs or job steps.
 
 <tr>
 
-<td >strigger</td>
+<td ><code>strigger</code></td>
 
 <td >used to set, get or view event triggers.</td>
 
