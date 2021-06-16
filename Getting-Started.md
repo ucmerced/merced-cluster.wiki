@@ -168,9 +168,17 @@ below in the section on Running Jobs & Queue Details.
 
 <tr>
 
-<td >**Command**</td>
+<td> 
 
-<td >**Description**</td>
+**Command** 
+
+</td>
+
+<td>
+
+**Description**
+
+</td>
 
 </tr>
 
@@ -282,21 +290,29 @@ develop an awareness of their resource needs.
 
 <tr>
 
-<td >**Queue**</td>
+<td >
 
-<td >**Max**
-
-**Wall** **Time**
+**Queue**
 
 </td>
 
-<td >**Max**
+<td >
 
-**Cores**
+**Max Wall Time**
 
 </td>
 
-<td >**Description**</td>
+<td >
+
+**Max Cores**
+
+</td>
+
+<td >
+
+**Description**
+
+</td>
 
 </tr>
 
@@ -364,9 +380,17 @@ The command sbatch, which is shown below, is used to submit jobs to the queue. A
 
 <tr>
 
-<td >**Command**</td>
+<td >
 
-<td >**Description**</td>
+**Command**
+
+</td>
+
+<td >
+
+**Description**
+
+</td>
 
 </tr>
 
