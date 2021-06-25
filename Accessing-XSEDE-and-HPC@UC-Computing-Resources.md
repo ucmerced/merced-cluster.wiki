@@ -4,8 +4,8 @@ We’re lucky to have the MERCED Cluster on campus that’s free and open to fac
 
 These are national-level computing resources. They are among the fastest supercomputers in the world. And you can access them for FREE!
 
-Here’s an introductory video on what XSEDE is.
-https://www.youtube.com/watch?time_continue=2&v=PBUIBJHZzD4
+Here’s an introductory [video](https://www.youtube.com/watch?v=PBUIBJHZzD4&t=2s) on what XSEDE is.
+
 
 From [XSEDE Website](https://www.xsede.org/)
 You can request to use the nearly two dozen resources allocated via XSEDE. Almost all U.S.-based university and non-profit researchers are eligible to [request resource allocations](https://portal.xsede.org/allocations/announcements), **at no cost to you**. Allocations are available if you are just getting started in computational science, visualization, or data analysis, if you are an experienced HPC user with large-scale needs or if you are deploying a science gateway. XSEDE also supports allocations for academic courses and training activities. XSEDE provides in depth support for all of these activities through its [Extended Collaborative Support Service program](https://www.xsede.org/for-users/ecss).
