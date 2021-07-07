@@ -2,7 +2,7 @@
 
 # Requesting an account
 
-Request an account via the UC Merced [IT website Research Computing website](https://it.ucmerced.edu/content/new-user-account-merced-cluster-and-other-research-computing-systems). Accounts and Basic usage of the Merced Cluster is provided free of charge. 
+Request an account via the UC Merced [IT website Research Computing website](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=643ea9ff1b67a0543a003112cd4bcba3&form_id=280d8bb04f72f6006137d0af0310c7b0). Accounts and Basic usage of the Merced Cluster is provided free of charge. 
 
 
 # Introductory comments
@@ -101,7 +101,7 @@ Those are 3 folders that you will start with.
 
 Unlike with your computer you cannot just run a program on a supercomputer. It is a shared resources, so you need to wait in line when running a process for more than a few minutes. 
 
-Let'see how to run our first job. in the `help` folder you will find `projectile.exe` and `sample.sub`. The former one is a compiled binary that compute the trajectory of a projectile, the later is a set of instruction that tell the super computer how to run `projectile.exe`; copy both to your home folder denoted `~`:
+Let's see how to run our first job. in the `help` folder you will find `projectile.exe` and `sample.sub`. The former one is a compiled binary that compute the trajectory of a projectile, the later is a set of instruction that tell the super computer how to run `projectile.exe`; copy both to your home folder denoted `~`:
 
 ```
 $ cp ~/help/projectile.exe ~/
