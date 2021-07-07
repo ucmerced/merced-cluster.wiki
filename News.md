@@ -1,20 +1,20 @@
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/26/2021): FIX
 
 The MERCED cluster is back online. JupyterHub is accessible and users can submit jobs again. We apologize for the disruption and will continue to closely monitor the MERCED cluster this weekend.
-If you experience any issues, we encourage you to open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation). 
+If you experience any issues, we encourage you to open a ticket to the CIRT team [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4). 
 
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021): WORKAROUND
-CIRT is determining a workaround for the MERCED cluster users while we fully restore services on the head node. JupyterHub access is disabled during this time. We encourage you monitor Wiki News page for updates and if you experience any issues, open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation).
+CIRT is determining a workaround for the MERCED cluster users while we fully restore services on the head node. JupyterHub access is disabled during this time. We encourage you monitor Wiki News page for updates and if you experience any issues, open a ticket to the CIRT team [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4). 
 
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/25/2021)
 
-CIRT is investigating unexpected crashes on MERCED cluster. Users will not be able to submit jobs until the root cause is diagnosed and resolved. We apologize for any inconvenience. We encourage you monitor Wiki News page (https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a ticket to the CIRT team here(https://it.ucmerced.edu/content/research-general-requestconsultation).
+CIRT is investigating unexpected crashes on MERCED cluster. Users will not be able to submit jobs until the root cause is diagnosed and resolved. We apologize for any inconvenience. We encourage you monitor Wiki News page (https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a ticket to the CIRT team [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4). 
 
 ## MERCED CLUSTER UNEXPECTED REBOOT (03/25/2021)
 
 The MERCED cluster head node rebooted unexpectedly last night. Jobs submitted to the cluster might have been impacted because of this reboot. At this time Cluster is stable and jobs can be submitted. OIT CIRT team is investigating the root cause of this reboot and impact. We apologize for any inconvenience this has caused in your work.
 
-We encourage you monitor [Wiki News page](https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a [ticket](https://it.ucmerced.edu/content/research-general-requestconsultation) to the CIRT team here.
+We encourage you monitor [Wiki News page](https://github.com/ucmerced/merced-cluster/wiki/News) for updates and if you experience any issues, open a [ticket](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4) to the CIRT team here.
 
 -CIRT Team
 ***
@@ -73,7 +73,7 @@ Next maintenance communications before the maintenance cycle - **19th Feb, 24th 
 * Apr. 6-8, 2021 El Capitan
 * May. 4-6, 2021 Burrata
 
-Any questions re. MERCED cluster maintenance cycle should be addressed via ServiceNow ticket [here](https://it.ucmerced.edu/content/research-general-requestconsultation).
+Any questions re. MERCED cluster maintenance cycle should be addressed via ServiceNow ticket [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
 Thank You,
 CIRT Team
