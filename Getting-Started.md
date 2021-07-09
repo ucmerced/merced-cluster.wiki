@@ -58,7 +58,7 @@ be accessible at all times by the associated PI.
 
 # Accessing MERCED
 
-The standard method for connecting to MERCED is by Secure Shell (ssh) commands.
+The standard method for connecting to MERCED is by Secure Shell <code>ssh</code> commands.
 Once you've requested an account you will be provided with your password.
 You will have to change your password on first login. 
 
