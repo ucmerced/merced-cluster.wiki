@@ -1,3 +1,8 @@
+### How do I make a General Request/Consultation? 
+OIT provides general request services or for assessments for individuals and research groups who wish to deploy research computing and advanced cyberinfrastructure techniques (e.g. high-performance computing, visualization, advanced networking and data collaboration, and advanced technology-enhanced workflow development).
+
+You can make a [General Request/Consultation](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4) here.
+
 ### How do I obtain an account on MERCED cluster?
 
 You can request a new user account on MERCED cluster [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=643ea9ff1b67a0543a003112cd4bcba3&form_id=280d8bb04f72f6006137d0af0310c7b0). All user accounts on MERCED cluster are associated with that of a faculty PI. The faculty PI should approve that the export control attestation form on file is up-to-date and/or complete a new export control attestation form.
@@ -118,6 +123,16 @@ We are happy to help you with any questions/computational needs for you and your
 * A number of methods allow transferring data in/out of MERCED Cluster. For most cases, we recommend using [SSH-based file transfer commands](https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server), such as <code>scp</code>, <code>sftp</code>, or <code>rsync</code>. They will provide the best performance for data transfers from and to campus.
 * Most casual data transfers could be done through the MERCED login node, by pointing your transfer tool to merced.ucmerced.edu.However, for transferring large amounts of data, FIONAs with dedicated bandwidths can be used for scheduled, unattended data transfers. If you are looking to complete a Big Data transfer, please submit a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
+### When/where are the HPC Walk-in Clinic hours?
+
+Bring your laptop, your code and your questions to the clinic and get expert help, right on the spot. Experienced graduate students are encouraged to come help your peers by mentoring them in HPC tips and tricks. Faculty are also welcome to join.
+Among others, Sarvani Chadalapaka (HPC Manager) will be available to meet with and help members of the campus research computing community at these sessions.
+
+**WHERE**  <br />Zoom coordinates: On MERCED cluster login page <br />
+**WHEN**  <br />
+Every Friday from 10:30 am to 12 noon  <br />
+**Contact Info**  <br />
+cirt@ucmerced.edu  <br />
 
 
 
