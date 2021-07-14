@@ -66,7 +66,7 @@ You can request for your account to have access to Jupyter and the JupyterHub in
 
 ## open a terminal application.
 
-On Mac and and linux you can use the built-in terminal application; and windows you can use [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Moba XTERM](https://mobaxterm.mobatek.net/) to open a terminal.
+On Mac and Linux you can use the built-in terminal application; on Windows you can use [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Moba XTERM](https://mobaxterm.mobatek.net/) to open a terminal.
 
 ```bash
 ssh <username>@merced.ucmerced.edu  
