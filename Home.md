@@ -16,7 +16,7 @@ You can request an account on the Merced cluster free of charge if you are affil
 ## First time using the MERCED cluster ? 
 
 First you need to [request an account](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=643ea9ff1b67a0543a003112cd4bcba3&form_id=280d8bb04f72f6006137d0af0310c7b0), then we recommend for you to continue with [[Getting Started]] then [[Introduction to slurm]]. 
-For further assistance, please see [Getting Help Section](https://github.com/ucmerced/merced-cluster/wiki/Getting-Help-With-Research-Computing)
+For further assistance, please see [FAQs](https://github.com/ucmerced/merced-cluster/wiki/FAQs)
 
 ---
 
