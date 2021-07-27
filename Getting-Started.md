@@ -141,6 +141,7 @@ We've highlighted the lines you need to modify. If you are unfamiliar with the t
 Let's quickly describe the files; the first 4 lines tell the super computer how many machine you are requested; how many tasks you expect to run, how many CPU per task, and how much memory per task. 
 So far we will not go beyond 1 machine (or node). Most of these are indicative of what you _expect_ to use. We will make sure you have _at least_ that available to run your program. If you use more we'll be unhappy; if you use way more you may get kicked out of the cluster. If you do not set --mem-per-cpu, be sure to use the --mem=? option to set how much memory you expect your job will use in total. Leaving both of these options may lead to your job not being scheduled to run.
 
+For parallelized MPI jobs, #SBATCH --constraint=ib should be used for the job to be scheduled on nodes with low-latency infiniband connection. This allows easier communication between nodes.
 
 
 
