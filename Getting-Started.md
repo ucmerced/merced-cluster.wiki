@@ -43,8 +43,8 @@ accounts associated with the non-compliant PI’s group.
 # Getting a MERCED account
 
 The daily maintenance of the MERCED cluster is presently shared by HPC
-Administrator Sarvani Chadalapaka, chemistry professor Hrant Hratchian and Research
-Facilitator Matthias Bussonnier. Accounts and usage of the Merced Cluster is provided
+Director Sarvani Chadalapaka and chemistry professor Hrant Hratchian.
+Accounts and usage of the Merced Cluster is provided
 free of charge. 
 
 The standard convention is for new users to be assigned a MERCED usernames
