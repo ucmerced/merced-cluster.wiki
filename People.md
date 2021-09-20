@@ -1,4 +1,4 @@
-The daily maintenance of the MERCED cluster is presently shared by HPC Manager [Sarvani Chadalapaka](https://it.ucmerced.edu/content/sarvani-chadalapaka) and Interim Directors of Computational Research Technologies [Dr. Hrant Hratchian](https://www.ucmerced.edu/content/hrant-p-hratchian) and [Dr. Suzanne S. Sindi](http://faculty.ucmerced.edu/ssindi/).
+The daily maintenance of the MERCED cluster is presently shared by HPC Director [Sarvani Chadalapaka](https://it.ucmerced.edu/content/sarvani-chadalapaka) and Interim Co-Advisors of Computational Research Technologies [Dr. Hrant Hratchian](https://www.ucmerced.edu/content/hrant-p-hratchian) and [Dr. Suzanne S. Sindi](http://faculty.ucmerced.edu/ssindi/).
 
 The MERCED cluster policies are overseen by the Committee on Research Computing (CoRC) which is currently chaired by Applied Mathematics professor [Dr. Suzanne S. Sindi](http://faculty.ucmerced.edu/ssindi/).
 
