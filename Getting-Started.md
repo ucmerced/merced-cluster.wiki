@@ -132,7 +132,7 @@ Let's edit `sample.sub`:
  whoami
 +date
  module load pgi
-+./projectile/.exe
++./projectile.exe
 +sleep 600
 ```
 
