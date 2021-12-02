@@ -1,0 +1,1 @@
+With the new NSF-MRI Cluster Pinnacles coming online, we are transitioning the MERCED cluster to a recharge service (effective January 1, 2022). This page has the most common questions received and will be keeping it up to date. 
