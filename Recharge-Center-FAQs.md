@@ -2,4 +2,4 @@ With the new NSF-MRI Cluster Pinnacles coming online, we are transitioning the M
 
 1. Is this the same regardless of whether we purchased our own nodes or not?
 
-The costs and the charges are for general Slurm partitions, not for PI-owned partitions. So, if users/groups purchased nodes for MERCED and are submitting jobs on PI/Group owned queues, users will not be charged for core-hours.
+1A. The costs and the charges are for general Slurm partitions, not for PI-owned partitions. So, if users/groups purchased nodes for MERCED and are submitting jobs on PI/Group owned queues, users will not be charged for core-hours.
