@@ -22,7 +22,7 @@ For UC users, the cost per core-hour is $0.01 and the cost for non-UC external u
 Remember, if you stay below or at your baseline allocation, you will not incur any fees.
 However, you can obtain access to other free compute resources such as our new NSF-MRI Pinnacles cluster, and XSEDE resources – and my team can provide consultation for how to access these resources.
 
-**CLICK [HERE](https://github.com/ucmerced/merced-cluster/wiki/Recharge-Center-FAQs) FOR RECHARGE CENTER FAQ: **
+**CLICK [HERE](https://github.com/ucmerced/merced-cluster/wiki/Recharge-Center-FAQs) FOR RECHARGE CENTER FAQ **
 
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/26/2021): FIX
 
