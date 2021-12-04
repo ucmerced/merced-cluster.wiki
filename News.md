@@ -1,3 +1,29 @@
+## MERCED CLUSTER RECHARGE SERVICES STARTING JAN 1, 2022
+
+With the new NSF-MRI Cluster Pinnacles coming online, we are transitioning the MERCED cluster to a recharge service (effective January 1, 2022). Users will receive a monthly baseline allocation of 100 cycles and Faculty PIs will be responsible for covering costs that exceed this baseline.
+ 
+The costs and policies for recharge were developed with consultation with the Committee on Research Computing (CoRC) and approved by the campus Recharge Committee.
+
+**What is happening?**
+Starting on January 1, 2022, each current MERCED cluster user will receive a baseline allocation of 100 core-hours(1) per month. If users stay below their baseline hours, no charge will occur. However, faculty PIs responsible for the user accounts will be charged monthly for core-hour usage over the baseline allocation.
+
+**What is the unit and of cost service?**
+MERCED cluster cycles are charged by core-hours(1).
+ 
+(1)A core-hour is a single compute core(2) used for one hour (a core-hour) and 2G of RAM. The total cost in core-hours for a complete computation is:
+ 
+Total Cost ($) = # of core-hours x Duration (wall clock hours) x Cost per core-hour
+ 
+(2)A core is an individual processor: the part of a computer that executes programs. (Fun Fact: The MERCED cluster has about 3100 cores.)
+ 
+For UC users, the cost per core-hour is $0.01 and the cost for non-UC external users is $0.02.
+ 
+**I don’t want to pay for MERCED what are my options?**
+Remember, if you stay below or at your baseline allocation, you will not incur any fees.
+However, you can obtain access to other free compute resources such as our new NSF-MRI Pinnacles cluster, and XSEDE resources – and my team can provide consultation for how to access these resources.
+
+**CLICK [HERE](https://github.com/ucmerced/merced-cluster/wiki/Recharge-Center-FAQs) FOR RECHARGE CENTER FAQ: **
+
 ## UNEXPECTED CRASHES ON MERCED CLUSTER (03/26/2021): FIX
 
 The MERCED cluster is back online. JupyterHub is accessible and users can submit jobs again. We apologize for the disruption and will continue to closely monitor the MERCED cluster this weekend.
