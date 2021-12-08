@@ -26,6 +26,7 @@
    * [Running LAMMPS on MERCED](https://github.com/ucmerced/merced-cluster/wiki/Running-LAMMPS-on-MERCED#running-lammps-on-merced)
    * [Use LAMMPS using Conda](https://github.com/ucmerced/merced-cluster/wiki/Running-LAMMPS-on-MERCED#use-lammps-using-conda)
 * [Running Matlab on MERCED](https://github.com/ucmerced/merced-cluster/wiki/Using-Matlab-on-MERCED)
+* [Running Jobs using dstrubbe.q](https://github.com/ucmerced/merced-cluster/wiki/Running-Jobs-on-dstrubbe.q)
 * [QSB Storage on MERCED cluster](https://github.com/ucmerced/merced-cluster/wiki/QSB-Storage-on-MERCED-cluster)
 * [Transferring Files](https://github.com/ucmerced/merced-cluster/wiki/Transferring-Files)
 * [Using X Windows](https://github.com/ucmerced/merced-cluster/wiki/Using-X-Windows)
