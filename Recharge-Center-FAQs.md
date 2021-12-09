@@ -11,3 +11,6 @@ Committee on Research Computing is scheduled to meet on the Dec 10th, 2021. Once
 
 **3. Can I purchase core-hours in advance?**
 Since recharge services are pay-per-use services, users cannot purchase core-hours in advance. However, you can purchase “condo-model” CPU/GPU compute node(s) for Pinnacles for seamless access to compute resources after Jan 1, 2022. Request for a Pinnacles condo-model purchase [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
+
+**4. Can faculty charge recharge services directly to a grant? 
+Grant funds have restrictions on how the funding can be spent and every grant is unique. So, as long as recharge service is allowable expense under the grant, then faculty can charge recharge services directly to the grant. Each grant has a unique COA#. Please ensure that your 
