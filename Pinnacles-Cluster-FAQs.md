@@ -1,4 +1,4 @@
-# Following are some FAQs regarding Pinnacles cluster
+# Pinnacles cluster FAQs
 
 1.**My group is beta-testing Pinnacles. Are there any additional steps for me to request access to Pinnacles?**
 No. If your group is beta-testing Pinnacles, then your group has access to Pinnacles cluster. If you need additional users added to your group, please submit an IT ticket [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=643ea9ff1b67a0543a003112cd4bcba3&form_id=280d8bb04f72f6006137d0af0310c7b0)
