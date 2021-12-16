@@ -14,7 +14,7 @@ Get into contact with me at schadalapaka <at> ucmerced.edu
 **What is happening?**
 Starting on January 1, 2022, each current MERCED cluster user will receive a baseline allocation of 100 core-hours(1) per month. If users stay below their baseline hours, no charge will occur. However, faculty PIs responsible for the user accounts will be charged monthly for core-hour usage over the baseline allocation.
 
-**Important note: The charges are only applicable to general partitions. Jobs run on Department-owned queues, PI-owned queues will not be charged.**
+**Important note: The charges are only incurred on general partitions. Jobs run on Department-owned queues, PI-owned queues will not be charged.**
 
 **Faculty PIs:**
 Please ensure that the user accounts listed in your account are accurate.
