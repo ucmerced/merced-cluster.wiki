@@ -11,23 +11,19 @@ This purpose of this email is to provide general guidance into these policies. I
 Schedule a recharge center consultation here 
 Get into contact with me at schadalapaka <at> ucmerced.edu
  
-What is happening?
+**What is happening?**
 Starting on January 1, 2022, each current MERCED cluster user will receive a baseline allocation of 100 core-hours(1) per month. If users stay below their baseline hours, no charge will occur. However, faculty PIs responsible for the user accounts will be charged monthly for core-hour usage over the baseline allocation.
 
 **Important note: The charges are only applicable to general partitions. Jobs run on Department-owned queues, PI-owned queues will not be charged.**
 
-Faculty PIs:
+**Faculty PIs:**
 Please ensure that the user accounts listed in your account are accurate.
  
 Step-1: Please edit the <NetID>.xlsx file from the folder here.
 Step-2: In Column C of the xlsx, please mark the users as “Active” if they are currently in your research group. Please mark “Inactive” if researchers are no longer in your research group.
 Step-3: Please add a COA # corresponding to active users in column D.
  
-Example spreadsheet here:
- 
-
- 
-What is the unit and of cost service?
+**What is the unit and of cost service?**
 MERCED cluster cycles are charged by core-hours(1).
  
 (1)A core-hour is a single compute core(2) used for one hour (a core-hour) and 2G of RAM. The total cost in core-hours for a complete computation is:
@@ -38,11 +34,11 @@ Total Cost ($) = # of core-hours x Duration (wall clock hours) x Cost per core-h
  
 For UC users, the cost per core-hour is $0.01 and the cost for external users is $0.02.
  
-I don’t want to pay for MERCED what are my options?
+**I don’t want to pay for MERCED what are my options?**
 Remember, if you stay below or at your baseline allocation, you will not incur any fees.
 However, you can obtain access to other free compute resources such as our new NSF-MRI Pinnacles cluster, and XSEDE resources – and my team can provide consultation for how to access these resources. Schedule a consultation here.
  
-I have other questions!
+**I have other questions!**
 We have put together a FAQ page that has the most common questions received and will be keeping it up to date.
  
 Once again, I am glad to answer any questions and address any concerns regarding MERCED cluster policies. You can schedule a one-on-one consultation with me here (schadalapaka <at> ucmerced.edu)
