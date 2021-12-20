@@ -19,7 +19,7 @@ Starting on January 1, 2022, each current MERCED cluster user will receive a bas
 **Faculty PIs:**
 Please ensure that the user accounts listed in your account are accurate.
  
-Step-1: Please edit the <NetID>.xlsx file from the folder here.
+Step-1: Please edit the <NetID>.xlsx file from the folder [here](https://merced-my.sharepoint.com/personal/yyu49_ucmerced_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fyyu49%5Fucmerced%5Fedu%2FDocuments%2FMERCED%5Frecharge).
 Step-2: In Column C of the xlsx, please mark the users as “Active” if they are currently in your research group. Please mark “Inactive” if researchers are no longer in your research group.
 Step-3: Please add a COA # corresponding to active users in column D.
  
