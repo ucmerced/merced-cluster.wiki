@@ -14,3 +14,10 @@ Since recharge services are pay-per-use services, users cannot purchase core-hou
 
 **4. Can faculty charge recharge services directly to a grant?** 
 Grant funds have restrictions on how the funding can be spent, and every grant is unique. So, as long as recharge service is allowable expense under the grant, then faculty can charge recharge services directly to the grant. Each grant has a unique COA#. Please ensure that your COA information is accurate in the MERCED recharge spreadsheet by emailing cirt@ucmerced.edu.
+
+**5. I do not want my research group to exceed free core-hour limit on MERCED.**
+The initial recharge center implementation will provide bi-weekly usage reports of their groups to faculty PIs. 
+If at any point, faculty would like for CIRT to revoke access to their group, CIRT can do so. 
+
+**6. I want access to free resources. How can I get access to them?**
+Remember, if you stay below or at your baseline allocation, you will not incur any fees. However, you can obtain access to other free compute resources such as our new NSF-MRI Pinnacles cluster, and XSEDE resources – and my team can provide consultation for how to access these resources. Schedule a consultation [here](https://arrangr.com/sarvani/rechargemeeting).
