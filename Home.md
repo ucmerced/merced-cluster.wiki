@@ -29,13 +29,13 @@ Remember, if you stay below or at your baseline allocation, you will not incur a
 However, you can obtain access to other free compute resources such as our new NSF-MRI Pinnacles cluster, and XSEDE resources – and my team can provide consultation for how to access these resources. Schedule a consultation here.
  
 I have other questions!
-We have put together a [FAQ page](https://github.com/ucmerced/merced-cluster/blob/master/Recharge-Center-FAQ) that has the most common questions received and will be keeping it up to date.
+We have put together a [FAQ page](https://ucmerced.github.io/hpc_docs/#/README) that has the most common questions received and will be keeping it up to date.
 
 Once again, I am glad to answer any questions and address any concerns regarding MERCED cluster policies. You can reach me at schadalapaka <at> ucmerced.edu
 
 # Follow the latest news.
 
-https://github.com/ucmerced/merced-cluster/wiki/News
+https://ucmerced.github.io/hpc_docs/#/news
 
 # Welcome to the MERCED-Cluster Wiki!
 
