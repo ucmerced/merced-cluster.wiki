@@ -15,7 +15,7 @@ Department.
 In order to initiate the process, the PI will need to send out a request to the
 department’s Business and Operations personnel.
 
-## Note
+****Note****
 
 After the student is done with his/her research work as
 “affiliate” and leaves the university,  Identity Management Administrators need
