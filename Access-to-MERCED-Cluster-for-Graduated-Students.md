@@ -1,3 +1,5 @@
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
+
 Some times, PIs may need a graduating/graduated student to assist them with the
 research work that they have started. Then, this student may need to have access
 to Merced cluster even after he/she graduates.
