@@ -1,3 +1,4 @@
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 We’re lucky to have the MERCED Cluster on campus that’s free and open to faculty and their graduate students, but what do you do if you need more computing power than the 1800+ cores we have on MERCED? There are other resources available to you than you might think. Two resources that are already available to us as part of the University of California: XSEDE and HPC@UC.
 
 **XSEDE** <br/>
