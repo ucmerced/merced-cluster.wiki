@@ -1,3 +1,5 @@
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
+
 **A Brief User Guide to the MERCED High Performance Cluster**
 
 # Requesting an account
