@@ -1,3 +1,5 @@
+#Our Wiki has moved to our newly published Documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to see our new documentation page! 
+
 # MERCED Cluster cycles will be a pay-per-use recharge center starting Jan-1 2022
 
 With the new NSF-MRI Cluster Pinnacles coming online, we are transitioning the MERCED cluster to a recharge service (effective January 1, 2022). Users will receive a monthly baseline allocation of 100 cycles and Faculty PIs will be responsible for covering costs that exceed this baseline.
