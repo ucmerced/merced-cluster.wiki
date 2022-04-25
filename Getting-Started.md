@@ -83,7 +83,7 @@ may also connect to MERCED using an x-terminal to spawn graphics based programs
 such as gnuplot, gimp, etc. For more information using x-terminals for such
 uses, contact the MERCED system administration team.
 
-**Getting around. **
+**Getting around.**
 
 In the following we will assume you have some familiarity with linux; if you do not feel free to book a consultation with the IT team; but a lot of resources are available on the internet. 
 
@@ -144,8 +144,6 @@ Let's quickly describe the files; the first 4 lines tell the super computer how 
 So far we will not go beyond 1 machine (or node). Most of these are indicative of what you _expect_ to use. We will make sure you have _at least_ that available to run your program. If you use more we'll be unhappy; if you use way more you may get kicked out of the cluster. If you do not set --mem-per-cpu, be sure to use the --mem=? option to set how much memory you expect your job will use in total. Leaving both of these options may lead to your job not being scheduled to run.
 
 For parallelized MPI jobs, #SBATCH --constraint=ib should be used for the job to be scheduled on nodes with low-latency infiniband connection. This allows easier communication between nodes.
-
-
 
 
 **Monitoring MERCED cluster**
