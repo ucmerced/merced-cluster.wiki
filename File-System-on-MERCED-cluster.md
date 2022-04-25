@@ -1,3 +1,5 @@
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
+
 # QUOTA UPDATES AND CHANGES
 **/data (this is the new data path)** 
 On your HOME space, if you run `ls -al | grep data` you should see 
