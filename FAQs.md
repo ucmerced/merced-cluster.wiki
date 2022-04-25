@@ -108,24 +108,24 @@ GPU cards. Some care is required to ensure resource requirements are properly co
 
 If your jobs are still failing, then please attend the HPC office hours (**Zoom link**: On MERCED cluster login page; **Time**: Every Friday from 10:30 am to 12 noon PST)  and/or submit a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
-### My jobs are running unusually slow...
+**My jobs are running unusually slow...**
 
 * Jobs could run slower than usual for a variety of reasons. But preliminary diagnoses should include ensuring that the  job is requesting for enough memory and CPU resources on the cluster
 * If your jobs are still slow, then please attend the HPC office hours (**Zoom link**: On MERCED cluster login page; **Time**: Every Friday from 10:30 am to 12 noon PST)  and/or submit a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
-### My job is not running how I intended it to. How do I cancel the job?
+**My job is not running how I intended it to. How do I cancel the job?**
 
 Use <code> scancel < JobID></code> where <code>< JobID></code> is the job allocation number.
 
-### How do I schedule a consultation?
+**How do I schedule a consultation?**
 
 We are happy to help you with any questions/computational needs for you and your research group. You are welcome to attend one of our HPC office hours (**Zoom link**: On MERCED cluster login page; **Time**: Every Friday from 10:30 am to 12 noon PST)  and/or submit a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
-### How do I move Big Data?
+**How do I move Big Data?**
 * A number of methods allow transferring data in/out of MERCED Cluster. For most cases, we recommend using [SSH-based file transfer commands](https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server), such as <code>scp</code>, <code>sftp</code>, or <code>rsync</code>. They will provide the best performance for data transfers from and to campus.
 * Most casual data transfers could be done through the MERCED login node, by pointing your transfer tool to merced.ucmerced.edu.However, for transferring large amounts of data, FIONAs with dedicated bandwidths can be used for scheduled, unattended data transfers. If you are looking to complete a Big Data transfer, please submit a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
-### When/where are the HPC Walk-in Clinic hours?
+**When/where are the HPC Walk-in Clinic hours?**
 
 Bring your laptop, your code and your questions to the clinic and get expert help, right on the spot. Experienced graduate students are encouraged to come help your peers by mentoring them in HPC tips and tricks. Faculty are also welcome to join.
 Among others, Sarvani Chadalapaka (HPC Manager) will be available to meet with and help members of the campus research computing community at these sessions.
