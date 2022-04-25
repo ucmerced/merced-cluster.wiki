@@ -2,12 +2,12 @@
 
 **A Brief User Guide to the MERCED High Performance Cluster**
 
-# Requesting an account
+**Requesting an account**
 
 Request an account via the UC Merced [IT website Research Computing website](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=643ea9ff1b67a0543a003112cd4bcba3&form_id=280d8bb04f72f6006137d0af0310c7b0). Accounts and Basic usage of the Merced Cluster is provided free of charge. 
 
 
-# Introductory comments
+**Introductory comments**
 
 The purpose of this document is to provide a brief introduction to the
 Multi-Environment Research Computer for Exploration and Discovery (MERCED)
@@ -20,7 +20,7 @@ of this brief guide is to provide new MERCED users with a simple set of steps
 to get started and to describe system-specific details necessary for running
 calculations.  
 
-# Mandatory acknowledgement
+**Mandatory acknowledgement**
 
 All MERCED users must agree to acknowledge the MERCED Cluster and the
 supporting NSF grant (ACI-1429783) in talks, posters, manuscripts, and other
@@ -42,7 +42,7 @@ CoRC report requests and/or failure to acknowledge MERCED usage in research
 dissemination  may result in suspension or termination of one or more user
 accounts associated with the non-compliant PI’s group.  
 
-# Getting a MERCED account
+**Getting a MERCED account**
 
 The daily maintenance of the MERCED cluster is presently shared by HPC
 Director Sarvani Chadalapaka and chemistry professor Hrant Hratchian.
@@ -58,7 +58,7 @@ when students, postdoctorals, and other group members depart the University and
 should no longer have access to MERCED. All data stored in a user accounts will
 be accessible at all times by the associated PI.  
 
-# Accessing MERCED
+**Accessing MERCED**
 
 The standard method for connecting to MERCED is by Secure Shell <code>ssh</code> commands.
 Once you've requested an account you will be provided with your password.
@@ -66,7 +66,7 @@ You will have to change your password on first login.
 
 You can request for your account to have access to Jupyter and the JupyterHub instance for access via a web-browser.
 
-## open a terminal application.
+**open a terminal application.**
 
 On Mac and Linux you can use the built-in terminal application; on Windows you can use [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [Moba XTERM](https://mobaxterm.mobatek.net/) to open a terminal.
 
@@ -83,7 +83,7 @@ may also connect to MERCED using an x-terminal to spawn graphics based programs
 such as gnuplot, gimp, etc. For more information using x-terminals for such
 uses, contact the MERCED system administration team.
 
-## Getting around. 
+**Getting around. **
 
 In the following we will assume you have some familiarity with linux; if you do not feel free to book a consultation with the IT team; but a lot of resources are available on the internet. 
 
@@ -99,7 +99,7 @@ Those are 3 folders that you will start with.
  - Put in `scratch` everything that is temporary; all files older than 5 weeks are removed from `scratch`. Use if for jobs checkpoints or similar.
  - help is the content of [this GitHub repository](https://github.com/ucmerced/merced-cluster) which is regularly synchronized with the cluster. It contains examples jobs and tests scripts. 
 
-## Run your first job.
+**Run your first job.**
 
 Unlike with your computer you cannot just run a program on a supercomputer. It is a shared resources, so you need to wait in line when running a process for more than a few minutes. 
 
@@ -148,9 +148,9 @@ For parallelized MPI jobs, #SBATCH --constraint=ib should be used for the job to
 
 
 
-# Monitoring MERCED cluster
+**Monitoring MERCED cluster**
 You can see the MERCED cluster status at http://merced.ucmerced.edu.
-# Modules
+**Modules**
 
 Many software and library packages require specific user environment settings
 for successful execution or use. The Modules Environment package provides a
@@ -240,7 +240,7 @@ corresponding to <code>&lt;mod_2&gt;</code>.
 
 </table>
 
-# Software and libraries
+**Software and libraries**
 
 MERCED offers a number of software packages and libraries for all users. A
 complete catalog of software and libraries available on MERCED is being
@@ -259,7 +259,7 @@ ucm_ssindi user group and/or the user group does not have executable
 permission, the owner can use the following commands from within the directory
 housing our_program  `chgrp ucm_ssindi our_program chmod g+x our_program`  
 
-# Running jobs & queue details
+**Running jobs & queue details**
 
 Production calculations must be run using MERCED’s queueing and scheduling
 system. As stated earlier, computationally intensive calculations should never
@@ -465,7 +465,7 @@ hostname
 datetime
 ```
 
-# About MERCED
+**About MERCED**
 
 A team of 17 UC Merced faculty prepared and submitted a Major Research
 Instrumentation (MRI) grant to the National Science Foundation (NSF) in early
