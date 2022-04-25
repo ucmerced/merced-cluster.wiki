@@ -1,4 +1,4 @@
-# Our Wiki has moved to our newly published Documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to see our new documentation page! 
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 
 # MERCED Cluster cycles will be a pay-per-use recharge center starting Jan-1 2022
 
