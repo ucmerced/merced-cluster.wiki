@@ -1,28 +1,28 @@
 # Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 
-### How do I make a General Request/Consultation? 
+****How do I make a General Request/Consultation?****
 OIT provides general request services or for assessments for individuals and research groups who wish to deploy research computing and advanced cyberinfrastructure techniques (e.g. high-performance computing, visualization, advanced networking and data collaboration, and advanced technology-enhanced workflow development).
 
 You can make a [General Request/Consultation](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4) here.
 
-### How do I obtain an account on MERCED cluster?
+**How do I obtain an account on MERCED cluster?**
 
 You can request a new user account on MERCED cluster [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=643ea9ff1b67a0543a003112cd4bcba3&form_id=280d8bb04f72f6006137d0af0310c7b0). All user accounts on MERCED cluster are associated with that of a faculty PI. The faculty PI should approve that the export control attestation form on file is up-to-date and/or complete a new export control attestation form.
 
-### How do I install software on a CIRT Managed cluster?
+**How do I install software on a CIRT Managed cluster?**
 * If the software package or version you need is not available in the list of provided software, you may compile and install it yourself. The recommended location for user-installed software is the <code>$HOME</code> path. 
 * If the software installation requires root (sudo) access and/or if you need further assistance installing the software, you can request service [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=b83ee9ff1b67a0543a003112cd4bcbde&form_id=0cb3dca04f7d4300b52ba1618110c7ff).
 
-### How do I change password on research cluster?
+**How do I change password on research cluster?**
 * You can request for changing your password on MERCED/any CIRT managed research cluster by submitting a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 * Please provide the name (and/or IP address) of the cluster on which you need your password updated.
 
-### Error Logging into research cluster/ error <code>ssh</code>ing into cluster
+**Error Logging into research cluster/ error <code>ssh</code>ing into cluster**
 * When accessing the research clusters from an off-campus location, please ensure you are logged into [UC Merced VPN](http://https//it.ucmerced.edu/VPN-Installation-Guides) to access your research cluster. VPN allows faculty, students and staff to connect to research computing resources from home or other off campus networks.
 
 * If you still run into errors logging into the cluster, please submit a general research request [here](https://ucmerced.service-now.com/servicehub?id=public_kb_article&sys_id=3c3ee9ff1b67a0543a003112cd4bcb13&form_id=06da3f8edbfc08103c4d56f3ce9619f4).
 
-### My cluster jobs failed with errors, what do I do?
+**My cluster jobs failed with errors, what do I do?**
 Cluster jobs can fail for a variety of reasons. But preliminary diagnoses should include ensuring that the...
 * job is not exceeding the wall-clock time specified in the job submission script / queue wall-clock limit
 
