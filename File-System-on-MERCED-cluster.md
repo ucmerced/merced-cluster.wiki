@@ -1,6 +1,6 @@
 # Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 
-# QUOTA UPDATES AND CHANGES
+**QUOTA UPDATES AND CHANGES**
 **/data (this is the new data path)** 
 On your HOME space, if you run `ls -al | grep data` you should see 
 ```shell
@@ -32,7 +32,7 @@ for everyone. Instead, use your own scratch directory for temporary files. Some
 codes may use `/tmp` by default and need to have the appropriate scratch
 directory configured.
 
-# Scratch Purging Policy
+**Scratch Purging Policy**
 
 Note: The `scratch` folder is purged periodically when the overall system storage reaches
 85% of capacity or higher. Usually two weeks notification will go out by
@@ -43,11 +43,11 @@ weeks will be removed from user's `scratch` data, and subsequently deleted.
 Depending of overall cluster usage, a grace period where files can be recovered
 will be available but is not guarantied.
 
-# Data Storage and Preservation Practices
+**Data Storage and Preservation Practices**
 
 **Recommendations from UC Merced Library Research Data Curation.**
 
-## Storage
+**Storage**
 
 Active data management is a key component of research data management and should be addressed in your data management plan. Active data are the data that you are currently working with for your research project(s), whether you are collecting them, analyzing them, or anything else. There are some key best practices for research data storage.
 
@@ -55,7 +55,7 @@ Active data management is a key component of research data management and should
 2. Local computers should only serve as temporary storage for your files
 3. Cloud storage, such as Box, can be a useful tool for longer term storage
 
-## Preservation
+**Preservation**
 
 [Dryad](https://datadryad.org/stash) is the default general-purpose repository for UC researchers who want to deposit data for long-term preservation. Dryad will assign a unique DOI to each dataset and link it to its associated publication (by DOI), to the researcher (by ORCID), and to the researcher's institution (by ROR).
 
