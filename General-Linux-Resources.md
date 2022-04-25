@@ -1,3 +1,5 @@
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
+
 * Bash terminal and scripting:
   http://proquest.safaribooksonline.com/book/operating-systems-and-server-administration/unix/0596009658/firstchapter
 * Emacs text editor:
