@@ -1,6 +1,6 @@
 # Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 
-*MERCED Cluster cycles will be a pay-per-use recharge center starting Jan-1 2022
+****MERCED Cluster cycles will be a pay-per-use recharge center starting Jan-1 2022
 
 With the new NSF-MRI Cluster Pinnacles coming online, we are transitioning the MERCED cluster to a recharge service (effective January 1, 2022). Users will receive a monthly baseline allocation of 100 cycles and Faculty PIs will be responsible for covering costs that exceed this baseline.
  
@@ -35,11 +35,11 @@ We have put together a [FAQ page](https://ucmerced.github.io/hpc_docs/#/README) 
 
 Once again, I am glad to answer any questions and address any concerns regarding MERCED cluster policies. You can reach me at schadalapaka <at> ucmerced.edu
 
-*Follow the latest news.
+****Follow the latest news.
 
 https://ucmerced.github.io/hpc_docs/#/news
 
-*Welcome to the MERCED-Cluster Wiki!
+****Welcome to the MERCED-Cluster Wiki!
 
 Feel free to edit these pages, all previous version are kept forever so if
 anything goes wrong we can always fix pages relatively easily. You can also
@@ -53,7 +53,7 @@ For further assistance, please see [FAQs](https://ucmerced.github.io/hpc_docs/#/
 
 ---
 
-* Wiki Contributors
+****Wiki Contributors
 * [Matthias Bussonnier](https://github.com/Carreau)
 * [Sarvani Chadalapaka](https://github.com/schadalapaka)
 * [Akshay Paropkari](https://github.com/akshayparopkari)
