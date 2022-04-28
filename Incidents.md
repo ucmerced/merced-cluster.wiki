@@ -1,6 +1,7 @@
 Merced Cluster incidents
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 
-## June 26.
+**June 26.**
 
 Timeline June 26:
  - 6:09 AM: Boaz Ilan send a mail to Sarvani and Matthias
