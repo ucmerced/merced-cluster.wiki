@@ -1,3 +1,4 @@
+# Our Wiki has moved to our newly published documentation page! Please [click here](https://ucmerced.github.io/hpc_docs/#/) to get redirected! 
 Jupyter is available on the Merced head node. 
 
 1) Ask Research IT for an account on the merced cluster
@@ -16,11 +17,11 @@ This new environment should appear in your Jupyter environment on Merced; You ca
 
 You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
-# Avoid running large jobs on the head node. 
+** Avoid running large jobs on the head node. **
 
 If you need to use the compute nodes, you may want to rely on a library like [Dask](https://dask.org/).
 
-# Python on merced
+**Python on merced**
 
 You can use any Python library on Merced using conda as stated in the Jupyter section above. 
 
@@ -51,17 +52,17 @@ source activate A_Name
 You can also update packages in these environment , read more on the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html), we also advise you to use [conda-forge](https://conda-forge.org/) if you need even more recents versions of your Python packages. 
 
 
-# (Interactive) Python parallel computing with Dask on Merced. 
+** (Interactive) Python parallel computing with Dask on Merced.** 
 
 If you are using Jupyter and/or Python on Merced, you may want to do some parallel computation, even with interactive work. 
 
 We recommend to install and setup [Dask](https://dask.org/) to do so.  Dask will provide you with workers that can run on the compute node while your interactive session can be on the head node. One advantage is that you can use Dask on your personal computer and only need minimal to no changes to run on merced. 
 
-## STEP 1 Get familiar with Dask.
+**STEP 1 Get familiar with Dask.**
 
 You need to know how to work with dask and to create a dask `client`. Refer to [dask]() documentation.
 
-## STEP 2 
+**STEP 2 **
 
 On merced you want to have access to
 [dask_jobqueue](https://jobqueue.dask.org/en/latest/generated/dask_jobqueue.SLURMCluster.html) and SLURMSluster. Instead of creating a client without any parameter start with the following:
@@ -89,7 +90,7 @@ client = Client(cluster)
 ```
 
 
-## TIP: run the same code on merced and your laptop
+**TIP: run the same code on merced and your laptop**
 ```
 import socket
 hostname = socket.gethostname()
@@ -103,7 +104,7 @@ from dask.distributed import Client
 client = Client(cluster)
 ```
 
-## Pre-emptible queue.
+**Pre-emptible queue.**
 
 If you are doing interactive work you may leave the workers idle for most of the time, preventing others to use resources. At the same time it would be great to use many core and a lot of RAM. 
 
