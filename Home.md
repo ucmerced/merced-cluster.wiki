@@ -35,11 +35,11 @@ We have put together a [FAQ page](https://ucmerced.github.io/hpc_docs/#/README) 
 
 Once again, I am glad to answer any questions and address any concerns regarding MERCED cluster policies. You can reach me at schadalapaka <at> ucmerced.edu
 
-****Follow the latest news.****
+**Follow the latest news.**
 
 https://ucmerced.github.io/hpc_docs/#/news
 
-****Welcome to the MERCED-Cluster Wiki!****
+**Welcome to the MERCED-Cluster Wiki!**
 
 Feel free to edit these pages, all previous version are kept forever so if
 anything goes wrong we can always fix pages relatively easily. You can also
